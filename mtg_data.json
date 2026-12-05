@@ -1,0 +1,4939 @@
+{
+  "keywords": [
+    {
+      "en": "Abandon",
+      "fr": "Abandonner",
+      "type": "action",
+      "hard": false,
+      "defEn": "Archenemy: put an ongoing scheme on the bottom of its deck.",
+      "defFr": "Archenemy : mettre une machination continue sous son deck.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": []
+    },
+    {
+      "en": "Absorb",
+      "fr": "Absorption",
+      "type": "ability",
+      "hard": false,
+      "defEn": "If a source would deal damage to this creature, prevent N of that damage.",
+      "defFr": "Si une source devait infliger des blessures à cette créature, empêchez N de ces blessures.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": []
+    },
+    {
+      "en": "Activate",
+      "fr": "Activer",
+      "type": "action",
+      "hard": false,
+      "defEn": "Use an activated ability by paying its cost.",
+      "defFr": "Utiliser une capacité activée en payant son coût.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": []
+    },
+    {
+      "en": "Actualize",
+      "fr": "Actualize",
+      "type": "ability word",
+      "hard": false,
+      "defEn": "",
+      "defFr": "",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [],
+      "frOk": false
+    },
+    {
+      "en": "Adamant",
+      "fr": "Inflexible",
+      "type": "ability word",
+      "hard": false,
+      "defEn": "Bonus if at least three mana of the same color was spent to cast the spell.",
+      "defFr": "Bonus si au moins trois manas de la même couleur ont été dépensés pour lancer le sort.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": []
+    },
+    {
+      "en": "Adapt",
+      "fr": "Adapter",
+      "type": "action",
+      "hard": false,
+      "defEn": "If this creature has no +1/+1 counters on it, put N +1/+1 counters on it.",
+      "defFr": "Si cette créature n'a aucun marqueur +1/+1, mettez-lui N marqueurs +1/+1.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": []
+    },
+    {
+      "en": "Addendum",
+      "fr": "Addenda",
+      "type": "ability word",
+      "hard": false,
+      "defEn": "Bonus if you cast the spell during your main phase.",
+      "defFr": "Bonus si vous lancez le sort pendant votre phase principale.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": []
+    },
+    {
+      "en": "Affinity",
+      "fr": "Affinité",
+      "type": "ability",
+      "hard": false,
+      "defEn": "This spell costs {1} less to cast for each permanent of the stated type you control.",
+      "defFr": "Ce sort coûte {1} de moins pour chaque permanent du type indiqué que vous contrôlez.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "affinite",
+        "affinity",
+        "réduction",
+        "reduction"
+      ]
+    },
+    {
+      "en": "Affinitycycling",
+      "fr": "Recyclage d'affinité",
+      "type": "ability",
+      "hard": false,
+      "defEn": "",
+      "defFr": "",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "recyclage d affinite",
+        "recyclage d'affinite",
+        "recyclagedaffinite"
+      ]
+    },
+    {
+      "en": "Afflict",
+      "fr": "Affliction",
+      "type": "ability",
+      "hard": false,
+      "defEn": "Whenever this creature becomes blocked, defending player loses N life.",
+      "defFr": "Chaque fois que cette créature est bloquée, le joueur défenseur perd N points de vie.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": []
+    },
+    {
+      "en": "Afterlife",
+      "fr": "Au-delà",
+      "type": "ability",
+      "hard": false,
+      "defEn": "When this creature dies, create N 1/1 white and black Spirit creature tokens with flying.",
+      "defFr": "Quand cette créature meurt, créez N jetons de créature 1/1 blanche et noire Esprit avec le vol.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "au dela",
+        "au-dela",
+        "audela"
+      ]
+    },
+    {
+      "en": "Aftermath",
+      "fr": "Répercussion",
+      "type": "ability",
+      "hard": false,
+      "defEn": "Cast this half of a split card only from your graveyard, then exile it.",
+      "defFr": "Lancez cette moitié de carte scindée uniquement depuis votre cimetière, puis exilez-la.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "repercussion"
+      ]
+    },
+    {
+      "en": "Airbend",
+      "fr": "Maîtriser l'Air",
+      "type": "action",
+      "hard": false,
+      "defEn": "Exile the permanents or spells. While exiled, their owner may cast them by paying {2}.",
+      "defFr": "Exilez les permanents ou sorts. Tant qu'ils sont exilés, leur propriétaire peut les lancer en payant {2}.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "maitriser l air",
+        "maitriser l'air",
+        "maitriserlair"
+      ]
+    },
+    {
+      "en": "Alliance",
+      "fr": "Alliance",
+      "type": "ability word",
+      "hard": false,
+      "defEn": "Triggers whenever another creature enters under your control.",
+      "defFr": "Se déclenche chaque fois qu'une autre créature arrive sous votre contrôle.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": []
+    },
+    {
+      "en": "Amass",
+      "fr": "Amasser",
+      "type": "action",
+      "hard": false,
+      "defEn": "Put N +1/+1 counters on an Army you control. If you don't control one, create a 0/0 black Zombie Army token first.",
+      "defFr": "Mettez N marqueurs +1/+1 sur une Armée que vous contrôlez. Si vous n'en avez pas, créez d'abord un jeton 0/0 noir Zombie Armée.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": []
+    },
+    {
+      "en": "Amplify",
+      "fr": "Amplification",
+      "type": "ability",
+      "hard": false,
+      "defEn": "As this enters, reveal any number of cards from your hand sharing a creature type with it. It enters with N +1/+1 counters per card revealed.",
+      "defFr": "En arrivant, révélez des cartes de votre main partageant un type de créature avec elle. Elle arrive avec N marqueurs +1/+1 par carte révélée.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": []
+    },
+    {
+      "en": "Annihilator",
+      "fr": "Annihilateur",
+      "type": "ability",
+      "hard": false,
+      "defEn": "Whenever this creature attacks, defending player sacrifices N permanents.",
+      "defFr": "Chaque fois que cette créature attaque, le joueur défenseur sacrifie N permanents.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "annihilator",
+        "sacrifice"
+      ]
+    },
+    {
+      "en": "Ascend",
+      "fr": "Ascension",
+      "type": "ability",
+      "hard": false,
+      "defEn": "If you control ten or more permanents, you get the city's blessing for the rest of the game.",
+      "defFr": "Si vous contrôlez dix permanents ou plus, vous obtenez la bénédiction de la cité pour le reste de la partie.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": []
+    },
+    {
+      "en": "Assemble",
+      "fr": "Assembler",
+      "type": "action",
+      "hard": false,
+      "defEn": "Contraptions: put the top card of your Contraption deck onto a sprocket of your choice.",
+      "defFr": "Contraptions : mettre la carte du dessus de votre deck de Contraptions sur un pignon de votre choix.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": []
+    },
+    {
+      "en": "Assimilate",
+      "fr": "Assimiler",
+      "type": "action",
+      "hard": false,
+      "defEn": "Gain control of a permanent and put a +1/+1 counter on it; it becomes a Borg artifact creature.",
+      "defFr": "Prenez le contrôle d'un permanent et mettez-lui un marqueur +1/+1 ; il devient une créature-artefact Borg.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": []
+    },
+    {
+      "en": "Assist",
+      "fr": "Assistance",
+      "type": "ability",
+      "hard": false,
+      "defEn": "Another player may pay some of this spell's generic mana cost.",
+      "defFr": "Un autre joueur peut payer une partie du coût de mana générique de ce sort.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "Assist"
+      ]
+    },
+    {
+      "en": "Attach",
+      "fr": "Attacher",
+      "type": "action",
+      "hard": false,
+      "defEn": "Move an Aura, Equipment or Fortification onto an object or player.",
+      "defFr": "Placer une Aura, un Équipement ou une Fortification sur un objet ou un joueur.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": []
+    },
+    {
+      "en": "Augment",
+      "fr": "Augmentation",
+      "type": "ability",
+      "hard": false,
+      "defEn": "Un-set: reveal this card from your hand and pay its cost to combine it with a host creature. Only as a sorcery.",
+      "defFr": "Un-set : révélez cette carte de votre main et payez son coût pour la combiner à une créature hôte. Rituel uniquement.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": []
+    },
+    {
+      "en": "Aura Swap",
+      "fr": "Échange d'aura",
+      "type": "ability",
+      "hard": false,
+      "defEn": "{Cost}: exchange this Aura with an Aura card in your hand.",
+      "defFr": "{Coût} : échangez cette Aura contre une carte d'Aura de votre main.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "auraswap",
+        "echange d aura",
+        "echange d'aura",
+        "echangedaura"
+      ]
+    },
+    {
+      "en": "Awaken",
+      "fr": "Éveil",
+      "type": "ability",
+      "hard": false,
+      "defEn": "If you cast this spell for its awaken cost, also put N +1/+1 counters on a land you control; it becomes a 0/0 Elemental creature with haste.",
+      "defFr": "Si vous lancez ce sort pour son coût d'éveil, mettez aussi N marqueurs +1/+1 sur un terrain que vous contrôlez ; il devient une créature Élémental 0/0 avec la célérité.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "eveil"
+      ]
+    },
+    {
+      "en": "Backup",
+      "fr": "Main-forte",
+      "type": "ability",
+      "hard": false,
+      "defEn": "When this creature enters, put N +1/+1 counters on target creature. If it's another creature, it also gains this creature's other abilities until end of turn.",
+      "defFr": "Quand cette créature arrive, mettez N marqueurs +1/+1 sur une créature ciblée. Si c'est une autre créature, elle gagne aussi les autres capacités de celle-ci jusqu'à la fin du tour.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "main forte",
+        "mainforte"
+      ]
+    },
+    {
+      "en": "Banding",
+      "fr": "Regroupement",
+      "type": "ability",
+      "hard": true,
+      "defEn": "Creatures with banding can attack or block together in a band. The controller of the band decides how combat damage dealt to it is assigned.",
+      "defFr": "Les créatures avec le regroupement peuvent attaquer ou bloquer en groupe. Le contrôleur du groupe répartit lui-même les blessures de combat infligées au groupe.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": []
+    },
+    {
+      "en": "Bargain",
+      "fr": "Négociation",
+      "type": "ability",
+      "hard": false,
+      "defEn": "As you cast this spell, you may sacrifice an artifact, an enchantment, or a token for a bonus effect.",
+      "defFr": "En lançant ce sort, vous pouvez sacrifier un artefact, un enchantement ou un jeton pour obtenir un effet bonus.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "negociation"
+      ]
+    },
+    {
+      "en": "Basic landcycling",
+      "fr": "Recyclage de terrain de base",
+      "type": "ability",
+      "hard": false,
+      "defEn": "{Cost}, Discard this card: search your library for a basic land card, reveal it, put it into your hand, then shuffle.",
+      "defFr": "{Coût}, défaussez cette carte : cherchez dans votre bibliothèque une carte de terrain de base, révélez-la, mettez-la dans votre main, puis mélangez.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "basiclandcycling",
+        "recyclagedeterraindebase"
+      ]
+    },
+    {
+      "en": "Battalion",
+      "fr": "Bataillon",
+      "type": "ability word",
+      "hard": false,
+      "defEn": "Triggers when this creature and at least two other creatures attack.",
+      "defFr": "Se déclenche quand cette créature et au moins deux autres créatures attaquent.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": []
+    },
+    {
+      "en": "Battle Cry",
+      "fr": "Cri de guerre",
+      "type": "ability",
+      "hard": false,
+      "defEn": "Whenever this creature attacks, each other attacking creature gets +1/+0 until end of turn.",
+      "defFr": "Chaque fois que cette créature attaque, chaque autre créature attaquante gagne +1/+0 jusqu'à la fin du tour.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "battlecry",
+        "crideguerre"
+      ]
+    },
+    {
+      "en": "Battlefront",
+      "fr": "Front de bataille",
+      "type": "ability word",
+      "hard": false,
+      "defEn": "Triggers when this creature attacks, based on how many opponents you attacked.",
+      "defFr": "Se déclenche quand cette créature attaque, selon le nombre d'adversaires attaqués.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "frontdebataille"
+      ]
+    },
+    {
+      "en": "Beam me up",
+      "fr": "Téléportation",
+      "type": "ability",
+      "hard": false,
+      "defEn": "You may cast this instant or sorcery from your graveyard for its cost when its condition is met.",
+      "defFr": "Vous pouvez lancer cet éphémère ou ce rituel depuis votre cimetière pour son coût quand sa condition est remplie.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "beammeup",
+        "teleportation"
+      ]
+    },
+    {
+      "en": "Behold",
+      "fr": "Contempler",
+      "type": "action",
+      "hard": false,
+      "defEn": "Reveal a card with the stated quality from your hand, or choose a permanent with that quality you control.",
+      "defFr": "Révéler de votre main une carte ayant la qualité indiquée, ou choisir un permanent que vous contrôlez ayant cette qualité.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": []
+    },
+    {
+      "en": "Bestow",
+      "fr": "Grâce",
+      "type": "ability",
+      "hard": true,
+      "defEn": "You may cast this card as an Aura for its bestow cost. If the enchanted creature leaves, this becomes a creature.",
+      "defFr": "Vous pouvez lancer cette carte comme une Aura pour son coût de bestow. Si la créature enchantée part, ce permanent devient une créature.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "grace"
+      ]
+    },
+    {
+      "en": "Blight",
+      "fr": "Gangrène",
+      "type": "action",
+      "hard": false,
+      "defEn": "Put N -1/-1 counters on a creature you control.",
+      "defFr": "Mettez N marqueurs -1/-1 sur une créature que vous contrôlez.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "gangrene"
+      ]
+    },
+    {
+      "en": "Blitz",
+      "fr": "Blitz",
+      "type": "ability",
+      "hard": false,
+      "defEn": "You may cast this for its blitz cost. It has haste and \"when this dies, draw a card\", and is sacrificed at the next end step.",
+      "defFr": "Vous pouvez lancer cette carte pour son coût de blitz. Elle a la célérité et « quand elle meurt, piochez une carte », et est sacrifiée à la prochaine étape de fin de tour.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "attaque eclair",
+        "attaqueeclair",
+        "Attaque éclair"
+      ]
+    },
+    {
+      "en": "Bloodrush",
+      "fr": "Coup de sang",
+      "type": "ability word",
+      "hard": false,
+      "defEn": "{Cost}, Discard this card: target attacking creature gets a bonus until end of turn.",
+      "defFr": "{Coût}, défaussez cette carte : une créature attaquante ciblée reçoit un bonus jusqu'à la fin du tour.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "coupdesang"
+      ]
+    },
+    {
+      "en": "Bloodthirst",
+      "fr": "Soif de sang",
+      "type": "ability",
+      "hard": false,
+      "defEn": "If an opponent was dealt damage this turn, this creature enters with N +1/+1 counters.",
+      "defFr": "Si un adversaire a subi des blessures ce tour-ci, cette créature arrive avec N marqueurs +1/+1.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "soifdesang"
+      ]
+    },
+    {
+      "en": "Boast",
+      "fr": "Vantardise",
+      "type": "ability",
+      "hard": false,
+      "defEn": "An activated ability usable only if this creature attacked this turn, and only once each turn.",
+      "defFr": "Capacité activée utilisable seulement si cette créature a attaqué ce tour-ci, et une seule fois par tour.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": []
+    },
+    {
+      "en": "Bolster",
+      "fr": "Renforcement",
+      "type": "action",
+      "hard": false,
+      "defEn": "Choose a creature you control with the least toughness and put N +1/+1 counters on it.",
+      "defFr": "Choisissez une créature que vous contrôlez d'endurance minimale et mettez N marqueurs +1/+1 sur elle.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": []
+    },
+    {
+      "en": "Bushido",
+      "fr": "Bushido",
+      "type": "ability",
+      "hard": false,
+      "defEn": "Whenever this creature blocks or becomes blocked, it gets +N/+N until end of turn.",
+      "defFr": "Chaque fois que cette créature bloque ou est bloquée, elle gagne +N/+N jusqu'à la fin du tour.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": []
+    },
+    {
+      "en": "Buyback",
+      "fr": "Rappel",
+      "type": "ability",
+      "hard": false,
+      "defEn": "You may pay an additional cost as you cast this spell. If you do, put it into your hand as it resolves instead of into your graveyard.",
+      "defFr": "Vous pouvez payer un coût supplémentaire en lançant ce sort. Si vous le faites, remettez-le dans votre main à sa résolution plutôt que dans votre cimetière.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": []
+    },
+    {
+      "en": "Cascade",
+      "fr": "Cascade",
+      "type": "ability",
+      "hard": true,
+      "defEn": "When you cast this spell, exile cards from the top of your library until you exile a nonland card with lesser mana value. You may cast it for free. Put the exiled cards on the bottom in random order.",
+      "defFr": "Quand vous lancez ce sort, exilez des cartes du dessus de votre bibliothèque jusqu'à exiler une carte non-terrain de coût converti inférieur. Vous pouvez la lancer gratuitement. Mettez les cartes exilées sous la bibliothèque dans un ordre aléatoire.",
+      "exEn": "You cast a 4-mana Cascade spell: you reveal until a nonland card with mana value 3 or less, and cast it for free. The cascade trigger resolves before your original spell.",
+      "exFr": "Vous lancez un sort à cascade de coût 4 : vous exilez jusqu'à une carte non-terrain de coût 3 ou moins et la lancez gratuitement. Le déclencheur de cascade se résout avant votre sort d'origine.",
+      "aliases": [
+        "cascade",
+        "gratuit"
+      ]
+    },
+    {
+      "en": "Cast",
+      "fr": "Lancer",
+      "type": "action",
+      "hard": false,
+      "defEn": "Put a card on the stack as a spell and pay its costs.",
+      "defFr": "Mettre une carte sur la pile comme un sort et en payer les coûts.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": []
+    },
+    {
+      "en": "Casualty",
+      "fr": "Victime",
+      "type": "ability",
+      "hard": false,
+      "defEn": "As you cast this spell, you may sacrifice a creature with power N or more. If you do, copy this spell.",
+      "defFr": "En lançant ce sort, vous pouvez sacrifier une créature de force N ou plus. Si vous le faites, copiez ce sort.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": []
+    },
+    {
+      "en": "Celebration",
+      "fr": "Célébration",
+      "type": "ability word",
+      "hard": false,
+      "defEn": "Bonus if two or more nonland permanents entered under your control this turn.",
+      "defFr": "Bonus si au moins deux permanents non-terrain sont arrivés sous votre contrôle ce tour-ci.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": []
+    },
+    {
+      "en": "Champion",
+      "fr": "Appui",
+      "type": "ability",
+      "hard": false,
+      "defEn": "When this enters, sacrifice it unless you exile another creature you control of the stated type. When this leaves, return the exiled card.",
+      "defFr": "Quand ce permanent arrive, sacrifiez-le à moins d'exiler une autre créature du type indiqué que vous contrôlez. Quand il part, rendez la carte exilée.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": []
+    },
+    {
+      "en": "Changeling",
+      "fr": "Changelin",
+      "type": "ability",
+      "hard": false,
+      "defEn": "This card is every creature type at all times.",
+      "defFr": "Cette carte est de tous les types de créature, en permanence.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": []
+    },
+    {
+      "en": "Channel",
+      "fr": "Transfert",
+      "type": "ability word",
+      "hard": false,
+      "defEn": "{Cost}, Discard this card: an effect you can use straight from your hand.",
+      "defFr": "{Coût}, défaussez cette carte : un effet utilisable directement depuis votre main.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": []
+    },
+    {
+      "en": "Choose a background",
+      "fr": "Choisissez un passé",
+      "type": "ability",
+      "hard": false,
+      "defEn": "You can have a Background as a second commander.",
+      "defFr": "Vous pouvez avoir un Passé comme second commandant.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "choisissez un passe",
+        "choisissezunpasse",
+        "chooseabackground"
+      ]
+    },
+    {
+      "en": "Chroma",
+      "fr": "Chromatique",
+      "type": "ability word",
+      "hard": false,
+      "defEn": "The effect counts the colored mana symbols among permanents or cards.",
+      "defFr": "L'effet compte les symboles de mana colorés présents sur des permanents ou des cartes.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": []
+    },
+    {
+      "en": "Cipher",
+      "fr": "Cryptage",
+      "type": "ability",
+      "hard": true,
+      "defEn": "After this spell resolves, you may exile it encoded on a creature you control. Whenever that creature deals combat damage to a player, cast a copy for free.",
+      "defFr": "Après la résolution de ce sort, vous pouvez l'exiler codé sur une créature que vous contrôlez. Chaque fois qu'elle blesse un joueur, lancez gratuitement une copie du sort.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": []
+    },
+    {
+      "en": "Clash",
+      "fr": "Confronter",
+      "type": "action",
+      "hard": false,
+      "defEn": "Each player reveals their top card and may put it on the bottom. The player with the highest mana value wins the clash.",
+      "defFr": "Chaque joueur révèle sa carte du dessus et peut la mettre dessous. Le joueur avec le plus haut coût converti gagne l'affrontement.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": []
+    },
+    {
+      "en": "Cleave",
+      "fr": "Tranchage",
+      "type": "ability",
+      "hard": false,
+      "defEn": "You may cast this spell for its cleave cost to remove the words in square brackets from its text.",
+      "defFr": "Vous pouvez lancer ce sort pour son coût de tranchage afin de retirer de son texte les mots entre crochets.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": []
+    },
+    {
+      "en": "Cloak",
+      "fr": "Voiler",
+      "type": "action",
+      "hard": false,
+      "defEn": "Put a card onto the battlefield face down as a 2/2 creature with ward {2}. If it's a creature card, you can turn it up for its mana cost.",
+      "defFr": "Mettez une carte sur le champ de bataille face cachée comme une créature 2/2 avec ward {2}. Si c'est une créature, vous pouvez la retourner en payant son coût de mana.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": []
+    },
+    {
+      "en": "Cohort",
+      "fr": "Cohorte",
+      "type": "ability word",
+      "hard": false,
+      "defEn": "Tap this and another untapped Ally you control as part of the cost.",
+      "defFr": "Engagez ce permanent et un autre Allié dégagé que vous contrôlez dans le cadre du coût.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": []
+    },
+    {
+      "en": "Collect evidence",
+      "fr": "Rassembler des preuves",
+      "type": "action",
+      "hard": false,
+      "defEn": "Exile cards from your graveyard with total mana value N or greater.",
+      "defFr": "Exilez de votre cimetière des cartes de coût converti total N ou plus.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "collectevidence",
+        "rassemblerdespreuves"
+      ]
+    },
+    {
+      "en": "Commander ninjutsu",
+      "fr": "Ninjutsu de commandant",
+      "type": "ability",
+      "hard": false,
+      "defEn": "Ninjutsu that can also be activated from the command zone.",
+      "defFr": "Ninjutsu qui peut aussi être activé depuis la zone de commandement.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "commanderninjutsu",
+        "ninjutsudecommandant"
+      ]
+    },
+    {
+      "en": "Companion",
+      "fr": "Compagnon",
+      "type": "ability",
+      "hard": true,
+      "defEn": "If this is your chosen companion and your deck meets its condition, you may pay {3} once to put it into your hand from outside the game.",
+      "defFr": "Si c'est votre compagnon et que votre deck respecte sa condition, vous pouvez payer {3} une fois pour le mettre dans votre main depuis l'extérieur de la partie.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": []
+    },
+    {
+      "en": "Compleated",
+      "fr": "Parachevé",
+      "type": "ability",
+      "hard": false,
+      "defEn": "If you paid life for Phyrexian mana in this planeswalker's cost, it enters with two fewer loyalty counters.",
+      "defFr": "Si vous avez payé des points de vie pour du mana phyrexian dans le coût de ce planeswalker, il arrive avec deux marqueurs « loyauté » de moins.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "paracheve"
+      ]
+    },
+    {
+      "en": "Conjure",
+      "fr": "Conjure",
+      "type": "action",
+      "hard": false,
+      "defEn": "Alchemy: create a card of the stated name and put it into the stated zone.",
+      "defFr": "Alchemy : créez une carte du nom indiqué et mettez-la dans la zone indiquée.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [],
+      "frOk": false
+    },
+    {
+      "en": "Connive",
+      "fr": "Connivence",
+      "type": "action",
+      "hard": false,
+      "defEn": "Draw N cards, then discard N cards. For each nonland card discarded, put a +1/+1 counter on this creature.",
+      "defFr": "Piochez N cartes puis défaussez-en N. Pour chaque carte non-terrain défaussée, mettez un marqueur +1/+1 sur cette créature.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": []
+    },
+    {
+      "en": "Conspire",
+      "fr": "Conspiration",
+      "type": "ability",
+      "hard": false,
+      "defEn": "As you cast this spell, you may tap two untapped creatures you control that share a color with it. If you do, copy it.",
+      "defFr": "En lançant ce sort, vous pouvez engager deux créatures dégagées que vous contrôlez partageant une couleur avec lui. Si vous le faites, copiez-le.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": []
+    },
+    {
+      "en": "Constellation",
+      "fr": "Constellation",
+      "type": "ability word",
+      "hard": false,
+      "defEn": "Triggers whenever an enchantment enters under your control.",
+      "defFr": "Se déclenche chaque fois qu'un enchantement arrive sous votre contrôle.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": []
+    },
+    {
+      "en": "Converge",
+      "fr": "Convergence",
+      "type": "ability word",
+      "hard": false,
+      "defEn": "The effect counts the number of colors of mana spent to cast the spell.",
+      "defFr": "L'effet compte le nombre de couleurs de mana dépensées pour lancer le sort.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": []
+    },
+    {
+      "en": "Convert",
+      "fr": "Convertir",
+      "type": "action",
+      "hard": false,
+      "defEn": "Turn a permanent over to its other face (for cards that convert instead of transform).",
+      "defFr": "Retourner un permanent sur son autre face (cartes qui se convertissent plutôt que se transforment).",
+      "exEn": "",
+      "exFr": "",
+      "aliases": []
+    },
+    {
+      "en": "Convoke",
+      "fr": "Convocation",
+      "type": "ability",
+      "hard": true,
+      "defEn": "Your creatures can help cast this spell. Each creature you tap while casting it pays for {1} or one mana of that creature's color.",
+      "defFr": "Vos créatures peuvent aider à lancer ce sort. Chaque créature engagée pendant le lancement paie {1} ou un mana de sa couleur.",
+      "exEn": "A {4}{G} spell with convoke: tap three green creatures to pay {G}{1}{1}, then pay the remaining {2} with mana.",
+      "exFr": "Un sort {4}{V} avec convocation : engagez trois créatures vertes pour payer {V}{1}{1}, puis payez les {2} restants en mana.",
+      "aliases": [
+        "convoke",
+        "engager",
+        "convoquer"
+      ]
+    },
+    {
+      "en": "Corrupted",
+      "fr": "Corrompu",
+      "type": "ability word",
+      "hard": false,
+      "defEn": "Bonus if an opponent has three or more poison counters.",
+      "defFr": "Bonus si un adversaire a au moins trois marqueurs poison.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": []
+    },
+    {
+      "en": "Council's dilemma",
+      "fr": "Dilemme du conseil",
+      "type": "ability word",
+      "hard": false,
+      "defEn": "Each player votes, starting with you; the effects depend on the votes.",
+      "defFr": "Chaque joueur vote en commençant par vous ; les effets dépendent des votes.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "council s dilemma",
+        "councilsdilemma",
+        "dilemmeduconseil"
+      ]
+    },
+    {
+      "en": "Counter",
+      "fr": "Contrecarrer",
+      "type": "action",
+      "hard": false,
+      "defEn": "Remove a spell or ability from the stack without it resolving or having any effect.",
+      "defFr": "Retirer un sort ou une capacité de la pile sans qu'il se résolve ni produise d'effet.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": []
+    },
+    {
+      "en": "Coven",
+      "fr": "Congrégation",
+      "type": "ability word",
+      "hard": false,
+      "defEn": "Bonus if you control three or more creatures with different powers.",
+      "defFr": "Bonus si vous contrôlez au moins trois créatures de forces différentes.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "congregation"
+      ]
+    },
+    {
+      "en": "Covercast",
+      "fr": "Covercast",
+      "type": "ability word",
+      "hard": false,
+      "defEn": "",
+      "defFr": "",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [],
+      "frOk": false
+    },
+    {
+      "en": "Craft",
+      "fr": "Façonner",
+      "type": "ability",
+      "hard": false,
+      "defEn": "Craft with [materials] [cost]: exile this permanent and the materials, then return it transformed. Only as a sorcery.",
+      "defFr": "façonner avec [matériaux] [coût] : exilez ce permanent et les matériaux, puis ramenez-le transformé. Rituel uniquement.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "faconnage",
+        "Façonnage"
+      ]
+    },
+    {
+      "en": "Create",
+      "fr": "Créer",
+      "type": "action",
+      "hard": false,
+      "defEn": "Put a token onto the battlefield.",
+      "defFr": "Mettre un jeton sur le champ de bataille.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "creer"
+      ]
+    },
+    {
+      "en": "Crew",
+      "fr": "Pilotage",
+      "type": "ability",
+      "hard": false,
+      "defEn": "Tap any number of untapped creatures you control with total power N or more: this Vehicle becomes an artifact creature until end of turn.",
+      "defFr": "Engagez des créatures dégagées que vous contrôlez de force totale N ou plus : ce Véhicule devient une créature-artefact jusqu'à la fin du tour.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "Piloter"
+      ]
+    },
+    {
+      "en": "Cumulative upkeep",
+      "fr": "Entretien cumulatif",
+      "type": "ability",
+      "hard": false,
+      "defEn": "At your upkeep, put an age counter on this permanent, then sacrifice it unless you pay its upkeep cost once for each age counter.",
+      "defFr": "À votre entretien, mettez un marqueur « âge » sur ce permanent, puis sacrifiez-le à moins de payer son coût d'entretien une fois par marqueur « âge ».",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "cumulativeupkeep",
+        "entretiencumulatif"
+      ]
+    },
+    {
+      "en": "Cycling",
+      "fr": "Recyclage",
+      "type": "ability",
+      "hard": false,
+      "defEn": "{Cost}, Discard this card: Draw a card.",
+      "defFr": "{Coût}, défaussez cette carte : piochez une carte.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "cycling",
+        "recycler",
+        "défausse"
+      ]
+    },
+    {
+      "en": "Dash",
+      "fr": "Précipitation",
+      "type": "ability",
+      "hard": false,
+      "defEn": "You may cast this for its dash cost. It has haste and returns to your hand at end of turn.",
+      "defFr": "Vous pouvez lancer cette carte pour son coût de précipitation. Elle a la célérité et revient dans votre main à la fin du tour.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "precipitation"
+      ]
+    },
+    {
+      "en": "Daybound",
+      "fr": "Diurne",
+      "type": "ability",
+      "hard": true,
+      "defEn": "This is the day side of a day/night card. When it becomes night, it transforms to its nightbound side.",
+      "defFr": "Face « jour » d'une carte jour/nuit. Quand il devient nuit, elle se transforme vers sa face « nuit ».",
+      "exEn": "",
+      "exFr": "",
+      "aliases": []
+    },
+    {
+      "en": "Deathtouch",
+      "fr": "Contact mortel",
+      "type": "ability",
+      "hard": true,
+      "defEn": "Any amount of damage this deals to a creature is enough to destroy it.",
+      "defFr": "Toute quantité de blessures infligée à une créature par cette source suffit à la détruire.",
+      "exEn": "A 1/1 with deathtouch blocks a 6/6: the 6/6 is destroyed (and the 1/1 dies too, unless it has first strike).",
+      "exFr": "Un 1/1 avec contact mortel bloque un 6/6 : le 6/6 est détruit (et le 1/1 meurt aussi, sauf s'il a l'initiative).",
+      "aliases": [
+        "contactmortel",
+        "toucher mortel",
+        "deathtouch",
+        "tue",
+        "mortel"
+      ]
+    },
+    {
+      "en": "Decayed",
+      "fr": "Décomposition",
+      "type": "ability",
+      "hard": false,
+      "defEn": "This creature can't block. When it attacks, sacrifice it at end of combat.",
+      "defFr": "Cette créature ne peut pas bloquer. Quand elle attaque, sacrifiez-la à la fin du combat.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "decomposition"
+      ]
+    },
+    {
+      "en": "Defender",
+      "fr": "Défenseur",
+      "type": "ability",
+      "hard": false,
+      "defEn": "This creature can't attack.",
+      "defFr": "Cette créature ne peut pas attaquer.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "defenseur",
+        "defender",
+        "mur"
+      ]
+    },
+    {
+      "en": "Delirium",
+      "fr": "Délire",
+      "type": "ability word",
+      "hard": false,
+      "defEn": "Bonus if there are four or more card types among cards in your graveyard.",
+      "defFr": "Bonus s'il y a au moins quatre types de cartes différents dans votre cimetière.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "delire"
+      ]
+    },
+    {
+      "en": "Delve",
+      "fr": "Fouille",
+      "type": "ability",
+      "hard": true,
+      "defEn": "Each card you exile from your graveyard while casting this spell pays for {1}.",
+      "defFr": "Chaque carte que vous exilez de votre cimetière pendant le lancement de ce sort paie {1}.",
+      "exEn": "A {5}{U} spell with delve and 4 cards in graveyard: exile them to pay {4}, then pay {1}{U}.",
+      "exFr": "Un sort {5}{U} avec fouille et 4 cartes au cimetière : exilez-les pour payer {4}, puis payez {1}{U}.",
+      "aliases": [
+        "delve",
+        "cimetière",
+        "creuser"
+      ]
+    },
+    {
+      "en": "Demonstrate",
+      "fr": "Démonstration",
+      "type": "ability",
+      "hard": false,
+      "defEn": "When you cast this spell, you may copy it. If you do, choose an opponent to also copy it.",
+      "defFr": "Quand vous lancez ce sort, vous pouvez le copier. Si vous le faites, choisissez un adversaire qui le copie aussi.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "demonstration"
+      ]
+    },
+    {
+      "en": "Descend",
+      "fr": "Descendu",
+      "type": "ability word",
+      "hard": false,
+      "defEn": "Bonus that depends on how many permanent cards are in your graveyard (descend 4, descend 8).",
+      "defFr": "Bonus qui dépend du nombre de cartes de permanent dans votre cimetière (descendu 4, descendu 8).",
+      "exEn": "",
+      "exFr": "",
+      "aliases": []
+    },
+    {
+      "en": "Desertwalk",
+      "fr": "Traversée des déserts",
+      "type": "ability",
+      "hard": false,
+      "defEn": "This creature can't be blocked as long as the defending player controls a Desert.",
+      "defFr": "Cette créature ne peut pas être bloquée tant que le joueur défenseur contrôle un désert.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "traversee des deserts",
+        "traverseedesdeserts"
+      ]
+    },
+    {
+      "en": "Destroy",
+      "fr": "Détruire",
+      "type": "action",
+      "hard": false,
+      "defEn": "Move a permanent from the battlefield to its owner's graveyard. Regeneration and indestructible can stop it.",
+      "defFr": "Mettre un permanent du champ de bataille dans le cimetière de son propriétaire. La régénération et l'indestructible peuvent l'empêcher.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "detruire"
+      ]
+    },
+    {
+      "en": "Detain",
+      "fr": "Détenir",
+      "type": "action",
+      "hard": false,
+      "defEn": "Until your next turn, the permanent can't attack or block and its activated abilities can't be activated.",
+      "defFr": "Jusqu'à votre prochain tour, le permanent ne peut ni attaquer ni bloquer et ses capacités activées ne peuvent pas être activées.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "detenir"
+      ]
+    },
+    {
+      "en": "Dethrone",
+      "fr": "Détrônement",
+      "type": "ability",
+      "hard": false,
+      "defEn": "Whenever this creature attacks the player with the most life or tied for most life, put a +1/+1 counter on it.",
+      "defFr": "Chaque fois que cette créature attaque le joueur ayant le plus de points de vie (ou à égalité), mettez un marqueur +1/+1 sur elle.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "detroner",
+        "Détrôner"
+      ]
+    },
+    {
+      "en": "Devoid",
+      "fr": "Carence",
+      "type": "ability",
+      "hard": false,
+      "defEn": "This card has no color.",
+      "defFr": "Cette carte n'a aucune couleur.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": []
+    },
+    {
+      "en": "Devour",
+      "fr": "Dévorement",
+      "type": "ability",
+      "hard": false,
+      "defEn": "As this enters, you may sacrifice any number of creatures. It enters with N +1/+1 counters for each creature sacrificed.",
+      "defFr": "En arrivant, vous pouvez sacrifier des créatures. Elle arrive avec N marqueurs +1/+1 par créature sacrifiée.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "devorement"
+      ]
+    },
+    {
+      "en": "Disappear",
+      "fr": "Volatilisation",
+      "type": "ability word",
+      "hard": false,
+      "defEn": "Bonus if a permanent left the battlefield under your control this turn.",
+      "defFr": "Bonus si un permanent a quitté le champ de bataille sous votre contrôle ce tour-ci.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": []
+    },
+    {
+      "en": "Discard",
+      "fr": "Se défausser",
+      "type": "action",
+      "hard": false,
+      "defEn": "Move a card from your hand to your graveyard.",
+      "defFr": "Mettre une carte de sa main dans son cimetière.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "se defausser",
+        "sedefausser"
+      ]
+    },
+    {
+      "en": "Discover",
+      "fr": "Découvrir",
+      "type": "action",
+      "hard": true,
+      "defEn": "Exile cards from the top of your library until you exile a nonland card with mana value N or less. Cast it for free or put it into your hand.",
+      "defFr": "Exilez des cartes du dessus de votre bibliothèque jusqu'à exiler une carte non-terrain de coût converti N ou moins. Lancez-la gratuitement ou mettez-la dans votre main.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "decouvrir"
+      ]
+    },
+    {
+      "en": "Disguise",
+      "fr": "Déguisement",
+      "type": "ability",
+      "hard": false,
+      "defEn": "You may cast this card face down as a 2/2 creature with ward {2} for {3}. Turn it face up for its disguise cost.",
+      "defFr": "Vous pouvez lancer cette carte face cachée comme une créature 2/2 avec ward {2} pour {3}. Retournez-la face visible pour son coût de déguisement.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "deguisement"
+      ]
+    },
+    {
+      "en": "Disturb",
+      "fr": "Perturbation",
+      "type": "ability",
+      "hard": false,
+      "defEn": "You may cast this card transformed from your graveyard for its disturb cost. If it would die, exile it instead.",
+      "defFr": "Vous pouvez lancer cette carte transformée depuis votre cimetière pour son coût de perturbation. Si elle devait mourir, exilez-la à la place.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": []
+    },
+    {
+      "en": "Doctor's companion",
+      "fr": "Compagnon du Docteur",
+      "type": "ability",
+      "hard": false,
+      "defEn": "You can have two commanders if the other is the Doctor.",
+      "defFr": "Vous pouvez avoir deux commandants si l'autre est le Docteur.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "compagnondudocteur",
+        "doctor s companion",
+        "doctorscompanion"
+      ]
+    },
+    {
+      "en": "Domain",
+      "fr": "Domaine",
+      "type": "ability word",
+      "hard": false,
+      "defEn": "The effect counts the basic land types among lands you control.",
+      "defFr": "L'effet compte les types de terrain de base parmi les terrains que vous contrôlez.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": []
+    },
+    {
+      "en": "Double",
+      "fr": "Doubler",
+      "type": "action",
+      "hard": false,
+      "defEn": "Double a creature's power or toughness, a number of counters, a life total or an amount of mana.",
+      "defFr": "Doubler la force ou l'endurance d'une créature, un nombre de marqueurs, un total de points de vie ou une quantité de mana.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": []
+    },
+    {
+      "en": "Double agenda",
+      "fr": "Double agenda",
+      "type": "ability",
+      "hard": false,
+      "defEn": "Conspiracy: start the game face down in the command zone and secretly choose two different card names.",
+      "defFr": "Conspiration : commence la partie face cachée dans la zone de commandement avec deux noms de cartes différents choisis en secret.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "doubleagenda"
+      ],
+      "frOk": false
+    },
+    {
+      "en": "Double strike",
+      "fr": "Double initiative",
+      "type": "ability",
+      "hard": true,
+      "defEn": "This creature deals first-strike combat damage and then regular combat damage.",
+      "defFr": "Cette créature inflige des blessures de combat deux fois : pendant la phase d'initiative, puis pendant la phase normale.",
+      "exEn": "A 3/3 with double strike that isn't blocked deals 3 + 3 = 6 damage. With lifelink you gain 6 life.",
+      "exFr": "Un 3/3 avec double initiative non bloqué inflige 3 + 3 = 6 blessures. Avec lien de vie, vous gagnez 6 points de vie.",
+      "aliases": [
+        "doubleinitiative",
+        "doublestrike",
+        "double frappe",
+        "double-strike",
+        "deux fois"
+      ]
+    },
+    {
+      "en": "Double team",
+      "fr": "Double team",
+      "type": "ability",
+      "hard": false,
+      "defEn": "Alchemy: whenever this creature attacks, if it isn't a token, conjure a duplicate of it into your hand; then both lose double team.",
+      "defFr": "Alchemy : chaque fois que cette créature attaque, si ce n'est pas un jeton, conjurez un double de celle-ci dans votre main ; les deux perdent alors double team.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "doubleteam"
+      ],
+      "frOk": false
+    },
+    {
+      "en": "Draft from a spellbook",
+      "fr": "Draft from a spellbook",
+      "type": "action",
+      "hard": false,
+      "defEn": "Alchemy: choose one of three random cards from the card's spellbook and put it into your hand.",
+      "defFr": "Alchemy : choisissez l'une de trois cartes aléatoires du grimoire de la carte et mettez-la dans votre main.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "draftfromaspellbook"
+      ],
+      "frOk": false
+    },
+    {
+      "en": "Dredge",
+      "fr": "Dragage",
+      "type": "ability",
+      "hard": false,
+      "defEn": "If you would draw a card, you may instead mill N cards and return this card from your graveyard to your hand.",
+      "defFr": "Si vous deviez piocher une carte, vous pouvez à la place mettre N cartes de votre bibliothèque au cimetière et renvoyer cette carte du cimetière dans votre main.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": []
+    },
+    {
+      "en": "Earthbend",
+      "fr": "Maîtriser la Terre",
+      "type": "action",
+      "hard": false,
+      "defEn": "Target land you control becomes a 0/0 haste creature with N +1/+1 counters. If it dies or is exiled, return it tapped.",
+      "defFr": "Un terrain ciblé que vous contrôlez devient une créature 0/0 avec la célérité et N marqueurs +1/+1. S'il meurt ou est exilé, ramenez-le engagé.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "maitriser la terre",
+        "maitriserlaterre"
+      ]
+    },
+    {
+      "en": "Echo",
+      "fr": "Écho",
+      "type": "ability",
+      "hard": false,
+      "defEn": "At the beginning of your upkeep after this permanent came under your control, sacrifice it unless you pay its echo cost.",
+      "defFr": "À votre entretien suivant l'arrivée de ce permanent sous votre contrôle, sacrifiez-le à moins de payer son coût d'écho.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": []
+    },
+    {
+      "en": "Eerie",
+      "fr": "Angoisse",
+      "type": "ability word",
+      "hard": false,
+      "defEn": "Triggers when an enchantment enters under your control or you fully unlock a Room.",
+      "defFr": "Se déclenche quand un enchantement arrive sous votre contrôle ou que vous déverrouillez entièrement une Pièce.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": []
+    },
+    {
+      "en": "Embalm",
+      "fr": "Embaumement",
+      "type": "ability",
+      "hard": false,
+      "defEn": "{Cost}, Exile this card from your graveyard: create a token copy, except it's a white Zombie. Only as a sorcery.",
+      "defFr": "{Coût}, exilez cette carte de votre cimetière : créez un jeton copie, sauf qu'il est un Zombie blanc. Rituel uniquement.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": []
+    },
+    {
+      "en": "Emerge",
+      "fr": "Émergence",
+      "type": "ability",
+      "hard": false,
+      "defEn": "You may cast this spell by sacrificing a creature and paying its emerge cost reduced by that creature's mana value.",
+      "defFr": "Vous pouvez lancer ce sort en sacrifiant une créature et en payant son coût d'émergence réduit du coût converti de cette créature.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "emergence"
+      ]
+    },
+    {
+      "en": "Eminence",
+      "fr": "Éminence",
+      "type": "ability word",
+      "hard": false,
+      "defEn": "The ability works from the command zone as well as from the battlefield.",
+      "defFr": "La capacité fonctionne depuis la zone de commandement aussi bien que depuis le champ de bataille.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": []
+    },
+    {
+      "en": "Empower Jace",
+      "fr": "Renforcer Jace",
+      "type": "action",
+      "hard": false,
+      "defEn": "Create (if needed) a Jace planeswalker token and put N loyalty counters on it.",
+      "defFr": "Créez (si besoin) un jeton planeswalker Jace et mettez-lui N marqueurs « loyauté ».",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "empowerjace",
+        "renforcerjace"
+      ]
+    },
+    {
+      "en": "Enchant",
+      "fr": "Enchanter",
+      "type": "ability",
+      "hard": false,
+      "defEn": "Aura keyword: says what the Aura can be attached to, and the Aura targets that object when cast.",
+      "defFr": "Mot-clé des Auras : indique à quoi l'Aura peut être attachée ; elle cible cet objet quand on la lance.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": []
+    },
+    {
+      "en": "Encore",
+      "fr": "Encore",
+      "type": "ability",
+      "hard": false,
+      "defEn": "{Cost}, Exile this card from your graveyard: for each opponent, create a token copy that attacks that player. Sacrifice them at end of turn. Only as a sorcery.",
+      "defFr": "{Coût}, exilez cette carte de votre cimetière : pour chaque adversaire, créez une copie-jeton qui attaque ce joueur. Sacrifiez-les à la fin du tour. Rituel uniquement.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": []
+    },
+    {
+      "en": "Endure",
+      "fr": "Endurer",
+      "type": "action",
+      "hard": false,
+      "defEn": "Create an N/N white Spirit creature token, unless you put N +1/+1 counters on that permanent instead.",
+      "defFr": "Créez un jeton de créature N/N blanche Esprit, à moins de mettre N marqueurs +1/+1 sur ce permanent à la place.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": []
+    },
+    {
+      "en": "Enlist",
+      "fr": "Enrôlement",
+      "type": "ability",
+      "hard": false,
+      "defEn": "As this creature attacks, you may tap a non-attacking creature you control. This creature gets +X/+0, where X is the tapped creature's power.",
+      "defFr": "Quand cette créature attaque, vous pouvez engager une créature non attaquante que vous contrôlez. Cette créature gagne +X/+0, X étant la force de l'autre.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "enrolement"
+      ]
+    },
+    {
+      "en": "Enrage",
+      "fr": "Rage",
+      "type": "ability word",
+      "hard": false,
+      "defEn": "Triggers whenever this creature is dealt damage.",
+      "defFr": "Se déclenche chaque fois que cette créature subit des blessures.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": []
+    },
+    {
+      "en": "Entwine",
+      "fr": "Union",
+      "type": "ability",
+      "hard": false,
+      "defEn": "You may pay an additional cost to choose all modes of this modal spell instead of just one.",
+      "defFr": "Vous pouvez payer un coût supplémentaire pour choisir tous les modes de ce sort modal plutôt qu'un seul.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": []
+    },
+    {
+      "en": "Epic",
+      "fr": "Épique",
+      "type": "ability",
+      "hard": false,
+      "defEn": "For the rest of the game you can't cast spells. At each of your upkeeps, copy this spell, except for its epic ability.",
+      "defFr": "Pour le reste de la partie, vous ne pouvez plus lancer de sorts. À chacun de vos entretiens, copiez ce sort (sans sa capacité épique).",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "epique"
+      ]
+    },
+    {
+      "en": "Equip",
+      "fr": "Équiper",
+      "type": "ability",
+      "hard": false,
+      "defEn": "{Cost}: Attach to target creature you control. Equip only as a sorcery.",
+      "defFr": "{Coût} : attachez à une créature ciblée que vous contrôlez. Ne s'active qu'à vitesse de rituel.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "equiper",
+        "equip",
+        "équipement",
+        "equipement",
+        "Équipement"
+      ]
+    },
+    {
+      "en": "Escalate",
+      "fr": "Intensification",
+      "type": "ability",
+      "hard": false,
+      "defEn": "Pay an additional cost for each mode you choose beyond the first.",
+      "defFr": "Payez un coût supplémentaire pour chaque mode choisi au-delà du premier.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": []
+    },
+    {
+      "en": "Escape",
+      "fr": "Échappée",
+      "type": "ability",
+      "hard": false,
+      "defEn": "You may cast this card from your graveyard for its escape cost, which includes exiling other cards from your graveyard.",
+      "defFr": "Vous pouvez lancer cette carte depuis votre cimetière en payant son coût d'échapper, qui inclut d'exiler d'autres cartes de votre cimetière.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "echappee",
+        "escape",
+        "échapper",
+        "echapper",
+        "cimetière"
+      ]
+    },
+    {
+      "en": "Eternalize",
+      "fr": "Éternalisation",
+      "type": "ability",
+      "hard": false,
+      "defEn": "{Cost}, Exile this card from your graveyard: create a token copy that's a 4/4 black Zombie with no mana cost. Only as a sorcery.",
+      "defFr": "{Coût}, exilez cette carte de votre cimetière : créez un jeton copie 4/4 noir Zombie sans coût de mana. Rituel uniquement.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "eternalisation"
+      ]
+    },
+    {
+      "en": "Evoke",
+      "fr": "Évocation",
+      "type": "ability",
+      "hard": true,
+      "defEn": "You may cast this spell for its evoke cost. If you do, it's sacrificed when it enters the battlefield.",
+      "defFr": "Vous pouvez lancer ce sort en payant son coût d'évocation. Si vous le faites, il est sacrifié quand il arrive sur le champ de bataille.",
+      "exEn": "You evoke a creature: its enters-the-battlefield effect triggers, then it's sacrificed. Great with sacrifice synergies or death triggers.",
+      "exFr": "Vous évoquez une créature : son effet d'arrivée se déclenche, puis elle est sacrifiée. Très bien avec les synergies de sacrifice ou de mort.",
+      "aliases": [
+        "evocation",
+        "evoke",
+        "évoquer",
+        "evoquer"
+      ]
+    },
+    {
+      "en": "Evolve",
+      "fr": "Évolution",
+      "type": "ability",
+      "hard": false,
+      "defEn": "Whenever a creature enters under your control, if it has greater power or toughness than this creature, put a +1/+1 counter on this creature.",
+      "defFr": "Chaque fois qu'une créature arrive sous votre contrôle, si sa force ou son endurance est supérieure à celle de cette créature, mettez un marqueur +1/+1 sur celle-ci.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "evolution"
+      ]
+    },
+    {
+      "en": "Exalted",
+      "fr": "Exaltation",
+      "type": "ability",
+      "hard": false,
+      "defEn": "Whenever a creature you control attacks alone, that creature gets +1/+1 until end of turn.",
+      "defFr": "Chaque fois qu'une créature que vous contrôlez attaque seule, elle gagne +1/+1 jusqu'à la fin du tour.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "exalted",
+        "seul"
+      ]
+    },
+    {
+      "en": "Exchange",
+      "fr": "Échanger",
+      "type": "action",
+      "hard": false,
+      "defEn": "Swap control of two permanents, or swap two values such as life totals.",
+      "defFr": "Échanger le contrôle de deux permanents, ou deux valeurs comme des totaux de points de vie.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "echanger"
+      ]
+    },
+    {
+      "en": "Exert",
+      "fr": "Surmener",
+      "type": "action",
+      "hard": false,
+      "defEn": "As this creature attacks, you may exert it. An exerted creature won't untap during your next untap step.",
+      "defFr": "Quand cette créature attaque, vous pouvez l'épuiser (exert). Une créature épuisée ne se dégage pas à votre prochaine étape de dégagement.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": []
+    },
+    {
+      "en": "Exhaust",
+      "fr": "Épuisement",
+      "type": "ability",
+      "hard": false,
+      "defEn": "An exhaust ability can be activated only once.",
+      "defFr": "Une capacité d'épuisement ne peut être activée qu'une seule fois.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "epuisement"
+      ]
+    },
+    {
+      "en": "Exile",
+      "fr": "Exiler",
+      "type": "action",
+      "hard": false,
+      "defEn": "Move an object to the exile zone, where it's out of the game unless an effect brings it back.",
+      "defFr": "Mettre un objet dans la zone d'exil, hors de la partie sauf si un effet le ramène.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": []
+    },
+    {
+      "en": "Exploit",
+      "fr": "Exploitation",
+      "type": "ability",
+      "hard": false,
+      "defEn": "When this creature enters, you may sacrifice a creature.",
+      "defFr": "Quand cette créature arrive, vous pouvez sacrifier une créature.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": []
+    },
+    {
+      "en": "Explore",
+      "fr": "Explorer",
+      "type": "action",
+      "hard": false,
+      "defEn": "Reveal the top card of your library. Put it into your hand if it's a land. Otherwise, put a +1/+1 counter on this creature, then put the card back or into your graveyard.",
+      "defFr": "Révélez la carte du dessus de votre bibliothèque. Si c'est un terrain, mettez-la dans votre main. Sinon, mettez un marqueur +1/+1 sur cette créature, puis remettez la carte au-dessus ou mettez-la au cimetière.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "explore",
+        "exploration"
+      ]
+    },
+    {
+      "en": "Extort",
+      "fr": "Extorsion",
+      "type": "ability",
+      "hard": false,
+      "defEn": "Whenever you cast a spell, you may pay {W/B}. If you do, each opponent loses 1 life and you gain that much life.",
+      "defFr": "Chaque fois que vous lancez un sort, vous pouvez payer {B/N}. Si vous le faites, chaque adversaire perd 1 point de vie et vous en gagnez autant.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": []
+    },
+    {
+      "en": "Fabricate",
+      "fr": "Fabrication",
+      "type": "ability",
+      "hard": false,
+      "defEn": "When this enters, put N +1/+1 counters on it or create N 1/1 Servo artifact creature tokens.",
+      "defFr": "Quand ce permanent arrive, mettez N marqueurs +1/+1 sur lui ou créez N jetons de créature-artefact 1/1 Servo.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": []
+    },
+    {
+      "en": "Face a dilemma",
+      "fr": "Faire face à un dilemme",
+      "type": "action",
+      "hard": false,
+      "defEn": "You face a dilemma when you choose one or more modes for a spell or ability that has a dilemma.",
+      "defFr": "Vous faites face à un dilemme quand vous choisissez un ou plusieurs modes d'un sort ou d'une capacité à dilemme.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "faceadilemma",
+        "faire face a un dilemme",
+        "fairefaceaundilemme"
+      ]
+    },
+    {
+      "en": "Fading",
+      "fr": "Évanescence",
+      "type": "ability",
+      "hard": false,
+      "defEn": "Enters with N fade counters. At your upkeep, remove one; if you can't, sacrifice it.",
+      "defFr": "Arrive avec N marqueurs « évanescence ». À votre entretien, retirez-en un ; si vous ne pouvez pas, sacrifiez ce permanent.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "evanescence"
+      ]
+    },
+    {
+      "en": "Fateful hour",
+      "fr": "Heure fatidique",
+      "type": "ability word",
+      "hard": false,
+      "defEn": "Bonus if you have 5 or less life.",
+      "defFr": "Bonus si vous avez 5 points de vie ou moins.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "fatefulhour",
+        "heurefatidique"
+      ]
+    },
+    {
+      "en": "Fateseal",
+      "fr": "Destin",
+      "type": "action",
+      "hard": false,
+      "defEn": "Look at the top N cards of an opponent's library and put any number of them on the bottom.",
+      "defFr": "Regarder les N cartes du dessus de la bibliothèque d'un adversaire et en mettre autant que vous voulez dessous.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": []
+    },
+    {
+      "en": "Fathomless descent",
+      "fr": "Descente insondable",
+      "type": "ability word",
+      "hard": false,
+      "defEn": "The effect counts the permanent cards in your graveyard.",
+      "defFr": "L'effet compte les cartes de permanent dans votre cimetière.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "descenteinsondable",
+        "fathomlessdescent"
+      ]
+    },
+    {
+      "en": "Fear",
+      "fr": "Peur",
+      "type": "ability",
+      "hard": false,
+      "defEn": "This creature can't be blocked except by artifact creatures and/or black creatures.",
+      "defFr": "Cette créature ne peut être bloquée que par des créatures-artefacts et/ou des créatures noires.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": []
+    },
+    {
+      "en": "Federation",
+      "fr": "Fédération",
+      "type": "ability word",
+      "hard": false,
+      "defEn": "Star Trek: ability counting the creature types among non-Borg creatures you control.",
+      "defFr": "Star Trek : capacité comptant les types de créature parmi les créatures non-Borg que vous contrôlez.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": []
+    },
+    {
+      "en": "Ferocious",
+      "fr": "Férocité",
+      "type": "ability word",
+      "hard": false,
+      "defEn": "Bonus if you control a creature with power 4 or greater.",
+      "defFr": "Bonus si vous contrôlez une créature de force 4 ou plus.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "ferocite"
+      ]
+    },
+    {
+      "en": "Fight",
+      "fr": "Se battre",
+      "type": "action",
+      "hard": false,
+      "defEn": "Two creatures each deal damage equal to their power to the other.",
+      "defFr": "Deux créatures s'infligent mutuellement des blessures égales à leur force.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "sebattre"
+      ]
+    },
+    {
+      "en": "Firebending",
+      "fr": "Maîtrise du Feu",
+      "type": "ability",
+      "hard": false,
+      "defEn": "Whenever this creature attacks, add N {R}. You don't lose this mana until end of combat.",
+      "defFr": "Chaque fois que cette créature attaque, ajoutez N {R}. Vous ne perdez pas ce mana avant la fin du combat.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "maitrise du feu",
+        "maitrisedufeu"
+      ]
+    },
+    {
+      "en": "First strike",
+      "fr": "Initiative",
+      "type": "ability",
+      "hard": false,
+      "defEn": "This creature deals combat damage before creatures without first strike (or double strike).",
+      "defFr": "Cette créature inflige ses blessures de combat avant les créatures sans initiative (ni double initiative).",
+      "exEn": "A 3/2 with first strike is blocked by a 2/3. It deals 3 damage first, the blocker dies before it can deal damage, and the attacker survives.",
+      "exFr": "Un 3/2 avec initiative est bloqué par un 2/3. Il inflige 3 blessures en premier, le bloqueur meurt avant d'avoir frappé et l'attaquant survit.",
+      "aliases": [
+        "firststrike",
+        "frappe en premier",
+        "first-strike",
+        "premiere frappe"
+      ]
+    },
+    {
+      "en": "Flanking",
+      "fr": "Débordement",
+      "type": "ability",
+      "hard": false,
+      "defEn": "Whenever a creature without flanking blocks this creature, the blocking creature gets -1/-1 until end of turn.",
+      "defFr": "Chaque fois qu'une créature sans débordement bloque cette créature, la créature bloqueuse gagne -1/-1 jusqu'à la fin du tour.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "debordement"
+      ]
+    },
+    {
+      "en": "Flash",
+      "fr": "Flash",
+      "type": "ability",
+      "hard": false,
+      "defEn": "You may cast this spell any time you could cast an instant.",
+      "defFr": "Vous pouvez lancer ce sort à tout moment où vous pourriez lancer un éphémère.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "éclair",
+        "instantané",
+        "ephemere"
+      ]
+    },
+    {
+      "en": "Flashback",
+      "fr": "Flashback",
+      "type": "ability",
+      "hard": false,
+      "defEn": "You may cast this card from your graveyard for its flashback cost. Then exile it.",
+      "defFr": "Vous pouvez lancer cette carte depuis votre cimetière en payant son coût de flashback. Ensuite, exilez-la.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "rétrospective",
+        "retrospective",
+        "cimetière"
+      ]
+    },
+    {
+      "en": "Flurry",
+      "fr": "Rafale",
+      "type": "ability word",
+      "hard": false,
+      "defEn": "Triggers when you cast your second spell each turn.",
+      "defFr": "Se déclenche quand vous lancez votre deuxième sort du tour.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": []
+    },
+    {
+      "en": "Flying",
+      "fr": "Vol",
+      "type": "ability",
+      "hard": false,
+      "defEn": "This creature can't be blocked except by creatures with flying or reach.",
+      "defFr": "Cette créature ne peut être bloquée que par des créatures avec le vol ou la portée.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "voler",
+        "voltiger",
+        "fly",
+        "flyer",
+        "aérien"
+      ]
+    },
+    {
+      "en": "Food",
+      "fr": "Nourriture",
+      "type": "action",
+      "hard": false,
+      "defEn": "Food token: an artifact with \"{2}, {T}, Sacrifice this token: You gain 3 life.\"",
+      "defFr": "Jeton Nourriture : un artefact avec « {2}, {T}, sacrifiez ce jeton : vous gagnez 3 points de vie. »",
+      "exEn": "",
+      "exFr": "",
+      "aliases": []
+    },
+    {
+      "en": "For Mirrodin!",
+      "fr": "Pour Mirrodin",
+      "type": "ability",
+      "hard": false,
+      "defEn": "When this Equipment enters, create a 2/2 red Rebel creature token, then attach this Equipment to it.",
+      "defFr": "Quand cet Équipement arrive, créez un jeton de créature 2/2 rouge Rebelle, puis attachez-lui cet Équipement.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "for mirrodin",
+        "formirrodin",
+        "pour mirrodin",
+        "pourmirrodin",
+        "Pour Mirrodin !"
+      ]
+    },
+    {
+      "en": "Forage",
+      "fr": "Fourrager",
+      "type": "action",
+      "hard": false,
+      "defEn": "Exile three cards from your graveyard or sacrifice a Food.",
+      "defFr": "Exilez trois cartes de votre cimetière ou sacrifiez une Nourriture.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": []
+    },
+    {
+      "en": "Forecast",
+      "fr": "Prévision",
+      "type": "ability",
+      "hard": false,
+      "defEn": "Once per turn during your upkeep, you may reveal this card from your hand and pay its cost to use its forecast ability.",
+      "defFr": "Une fois par tour pendant votre entretien, vous pouvez révéler cette carte de votre main et payer son coût pour utiliser sa capacité de prévision.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "prevision"
+      ]
+    },
+    {
+      "en": "Forestcycling",
+      "fr": "Recyclage de forêt",
+      "type": "ability",
+      "hard": false,
+      "defEn": "{Cost}, Discard this card: search your library for a Forest card, reveal it, put it into your hand, then shuffle.",
+      "defFr": "{Coût}, défaussez cette carte : cherchez dans votre bibliothèque une carte de forêt, révélez-la, mettez-la dans votre main, puis mélangez.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "recyclage de foret",
+        "recyclagedeforet"
+      ]
+    },
+    {
+      "en": "Forestwalk",
+      "fr": "Traversée des forêts",
+      "type": "ability",
+      "hard": false,
+      "defEn": "This creature can't be blocked as long as the defending player controls a Forest.",
+      "defFr": "Cette créature ne peut pas être bloquée tant que le joueur défenseur contrôle une forêt.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "traversee des forets",
+        "traverseedesforets"
+      ]
+    },
+    {
+      "en": "Foretell",
+      "fr": "Prédiction",
+      "type": "ability",
+      "hard": false,
+      "defEn": "During your turn, pay {2} to exile this card face down. Later, you may cast it for its foretell cost.",
+      "defFr": "Pendant votre tour, payez {2} pour exiler cette carte face cachée. Plus tard, vous pouvez la lancer pour son coût de prédiction.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "prediction"
+      ]
+    },
+    {
+      "en": "Formidable",
+      "fr": "Redoutable",
+      "type": "ability word",
+      "hard": false,
+      "defEn": "Bonus if creatures you control have total power 8 or greater.",
+      "defFr": "Bonus si vos créatures ont une force totale de 8 ou plus.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": []
+    },
+    {
+      "en": "Fortify",
+      "fr": "Fortification",
+      "type": "ability",
+      "hard": false,
+      "defEn": "{Cost}: attach this Fortification to target land you control. Only as a sorcery.",
+      "defFr": "{Coût} : attachez cette Fortification à un terrain ciblé que vous contrôlez. Rituel uniquement.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": []
+    },
+    {
+      "en": "Freerunning",
+      "fr": "Course libre",
+      "type": "ability",
+      "hard": false,
+      "defEn": "You may cast this spell for its freerunning cost if an Assassin or your commander dealt combat damage to a player this turn.",
+      "defFr": "Vous pouvez lancer ce sort pour son coût de course libre si un Assassin ou votre commandant a infligé des blessures de combat à un joueur ce tour-ci.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "courselibre"
+      ]
+    },
+    {
+      "en": "Frenzy",
+      "fr": "Frénésie",
+      "type": "ability",
+      "hard": false,
+      "defEn": "Whenever this creature attacks and isn't blocked, it gets +N/+0 until end of turn.",
+      "defFr": "Chaque fois que cette créature attaque et n'est pas bloquée, elle gagne +N/+0 jusqu'à la fin du tour.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "frenesie"
+      ]
+    },
+    {
+      "en": "Friends forever",
+      "fr": "Amis pour toujours",
+      "type": "ability",
+      "hard": false,
+      "defEn": "You can have two commanders if both have friends forever.",
+      "defFr": "Vous pouvez avoir deux commandants si les deux ont friends forever.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "amispourtoujours",
+        "friendsforever"
+      ]
+    },
+    {
+      "en": "Fuse",
+      "fr": "Fusion",
+      "type": "ability",
+      "hard": false,
+      "defEn": "You may cast both halves of this split card from your hand.",
+      "defFr": "Vous pouvez lancer les deux moitiés de cette carte scindée depuis votre main.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": []
+    },
+    {
+      "en": "Gift",
+      "fr": "Cadeau",
+      "type": "ability",
+      "hard": false,
+      "defEn": "As you cast this spell, you may promise an opponent a gift. If you do, they get it and the spell gets a stronger effect.",
+      "defFr": "En lançant ce sort, vous pouvez promettre un cadeau à un adversaire. Si vous le faites, il le reçoit et le sort a un effet plus fort.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": []
+    },
+    {
+      "en": "Goad",
+      "fr": "Inciter",
+      "type": "action",
+      "hard": false,
+      "defEn": "Until your next turn, the creature attacks each combat if able and attacks a player other than you if able.",
+      "defFr": "Jusqu'à votre prochain tour, la créature attaque à chaque combat si elle le peut, et attaque un autre joueur que vous si possible.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": []
+    },
+    {
+      "en": "Graft",
+      "fr": "Greffe",
+      "type": "ability",
+      "hard": false,
+      "defEn": "Enters with N +1/+1 counters. Whenever another creature enters, you may move a +1/+1 counter from this onto it.",
+      "defFr": "Arrive avec N marqueurs +1/+1. Chaque fois qu'une autre créature arrive, vous pouvez déplacer un marqueur +1/+1 de ce permanent sur elle.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": []
+    },
+    {
+      "en": "Grandeur",
+      "fr": "Grandeur",
+      "type": "ability word",
+      "hard": false,
+      "defEn": "Discard another card with the same name: get the effect.",
+      "defFr": "Défaussez une autre carte du même nom : obtenez l'effet.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": []
+    },
+    {
+      "en": "Gravestorm",
+      "fr": "Déluge de cimetière",
+      "type": "ability",
+      "hard": false,
+      "defEn": "When you cast this spell, copy it for each permanent put into a graveyard from the battlefield this turn.",
+      "defFr": "Quand vous lancez ce sort, copiez-le pour chaque permanent mis dans un cimetière depuis le champ de bataille ce tour-ci.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "deluge de cimetiere",
+        "delugedecimetiere"
+      ]
+    },
+    {
+      "en": "Halflingcycling",
+      "fr": "Recyclage de halfelin",
+      "type": "ability",
+      "hard": false,
+      "defEn": "{Cost}, Discard this card: search your library for a Halfling card, reveal it, put it into your hand, then shuffle.",
+      "defFr": "{Coût}, défaussez cette carte : cherchez dans votre bibliothèque une carte de Halfelin, révélez-la, mettez-la dans votre main, puis mélangez.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "recyclagedehalfelin"
+      ]
+    },
+    {
+      "en": "Harmonize",
+      "fr": "Harmonisation",
+      "type": "ability",
+      "hard": false,
+      "defEn": "You may cast this card from your graveyard for its cost, tapping a creature you control to reduce the cost by its power. Then exile it.",
+      "defFr": "Vous pouvez lancer cette carte depuis votre cimetière pour son coût, en engageant une créature que vous contrôlez pour réduire le coût de sa force. Ensuite, exilez-la.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": []
+    },
+    {
+      "en": "Harness",
+      "fr": "Maîtriser",
+      "type": "action",
+      "hard": false,
+      "defEn": "If this permanent isn't harnessed, it becomes harnessed (a one-way designation other cards can check).",
+      "defFr": "Si ce permanent n'est pas exploité (harnessed), il le devient (une désignation définitive que d'autres cartes peuvent vérifier).",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "maitriser"
+      ]
+    },
+    {
+      "en": "Haste",
+      "fr": "Célérité",
+      "type": "ability",
+      "hard": false,
+      "defEn": "This creature can attack and use {T} abilities as soon as it comes under your control.",
+      "defFr": "Cette créature peut attaquer et utiliser ses capacités avec {T} dès qu'elle arrive sous votre contrôle.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "celerite",
+        "rapidité",
+        "haste",
+        "vitesse"
+      ]
+    },
+    {
+      "en": "Haunt",
+      "fr": "Hantise",
+      "type": "ability",
+      "hard": true,
+      "defEn": "When this creature dies or this spell resolves, exile it haunting a target creature. When the haunted creature dies, you get the haunt effect.",
+      "defFr": "Quand cette créature meurt ou que ce sort se résout, exilez-la en hantant une créature ciblée. Quand la créature hantée meurt, vous obtenez l'effet de hantise.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": []
+    },
+    {
+      "en": "Heal",
+      "fr": "Soigner",
+      "type": "action",
+      "hard": false,
+      "defEn": "Remove the damage marked on a permanent.",
+      "defFr": "Retirer les blessures marquées sur un permanent.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": []
+    },
+    {
+      "en": "Heist",
+      "fr": "Heist",
+      "type": "action",
+      "hard": false,
+      "defEn": "Alchemy: look at three random nonland cards from an opponent's library, exile one face down; you may cast it later, spending mana as though it were any type.",
+      "defFr": "Alchemy : regardez trois cartes non-terrain aléatoires de la bibliothèque d'un adversaire et exilez-en une face cachée ; vous pourrez la lancer plus tard en dépensant du mana comme s'il était de n'importe quel type.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [],
+      "frOk": false
+    },
+    {
+      "en": "Hellbent",
+      "fr": "Acharnement",
+      "type": "ability word",
+      "hard": false,
+      "defEn": "Bonus if you have no cards in hand.",
+      "defFr": "Bonus si vous n'avez aucune carte en main.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": []
+    },
+    {
+      "en": "Hero's Reward",
+      "fr": "Hero's Reward",
+      "type": "ability word",
+      "hard": false,
+      "defEn": "",
+      "defFr": "",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "hero s reward",
+        "herosreward"
+      ],
+      "frOk": false
+    },
+    {
+      "en": "Heroic",
+      "fr": "Héroïque",
+      "type": "ability word",
+      "hard": false,
+      "defEn": "Triggers whenever you cast a spell that targets this creature.",
+      "defFr": "Se déclenche chaque fois que vous lancez un sort qui cible cette créature.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "heroique"
+      ]
+    },
+    {
+      "en": "Hexproof",
+      "fr": "Défense talismanique",
+      "type": "ability",
+      "hard": true,
+      "defEn": "This permanent or player can't be the target of spells or abilities your opponents control.",
+      "defFr": "Ce permanent ou ce joueur ne peut pas être la cible de sorts ou de capacités contrôlés par vos adversaires.",
+      "exEn": "Your opponent can't Doom Blade your hexproof creature, but a Wrath of God (which doesn't target) still destroys it. You can still target it yourself.",
+      "exFr": "Votre adversaire ne peut pas cibler votre créature avec Doom Blade, mais un Colère de Dieu (qui ne cible pas) la détruit quand même. Vous pouvez la cibler vous-même.",
+      "aliases": [
+        "defense talismanique",
+        "defensetalismanique",
+        "hexproof",
+        "talismanique",
+        "ciblage",
+        "cible",
+        "untargetable"
+      ]
+    },
+    {
+      "en": "Hexproof from",
+      "fr": "Défense talismanique contre",
+      "type": "ability",
+      "hard": false,
+      "defEn": "Can't be the target of spells or abilities from sources that have the stated quality (for example, hexproof from white).",
+      "defFr": "Ne peut pas être la cible de sorts ou de capacités de sources ayant la qualité indiquée (par exemple, défense talismanique contre le blanc).",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "defense talismanique contre",
+        "defensetalismaniquecontre",
+        "hexprooffrom"
+      ]
+    },
+    {
+      "en": "Hidden agenda",
+      "fr": "Ordre du jour caché",
+      "type": "ability",
+      "hard": false,
+      "defEn": "Conspiracy cards: starts the game face down in the command zone with a secretly named card; you may turn it face up.",
+      "defFr": "Cartes de Conspiration : commence la partie face cachée dans la zone de commandement avec un nom de carte choisi en secret ; vous pouvez la retourner.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "hiddenagenda",
+        "intentions cachees",
+        "intentionscachees",
+        "Intentions cachées"
+      ]
+    },
+    {
+      "en": "Hideaway",
+      "fr": "Cachette",
+      "type": "ability",
+      "hard": false,
+      "defEn": "When this enters, look at the top N cards, exile one face down and put the rest on the bottom. Later, play the exiled card for free when its condition is met.",
+      "defFr": "Quand ce permanent arrive, regardez les N cartes du dessus, exilez-en une face cachée et mettez les autres dessous. Plus tard, jouez-la gratuitement quand sa condition est remplie.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": []
+    },
+    {
+      "en": "Horsemanship",
+      "fr": "Équitation",
+      "type": "ability",
+      "hard": false,
+      "defEn": "This creature can't be blocked except by creatures with horsemanship.",
+      "defFr": "Cette créature ne peut être bloquée que par des créatures avec la équitation.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "equitation"
+      ]
+    },
+    {
+      "en": "Impending",
+      "fr": "Imminence",
+      "type": "ability",
+      "hard": false,
+      "defEn": "You may cast this for its impending cost. It enters with N time counters and isn't a creature until the last is removed.",
+      "defFr": "Vous pouvez le lancer pour son coût d'imminence. Il arrive avec N marqueurs « temps » et n'est pas une créature tant que le dernier n'est pas retiré.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": []
+    },
+    {
+      "en": "Imprint",
+      "fr": "Empreinte",
+      "type": "ability word",
+      "hard": false,
+      "defEn": "Exile a card as this enters; the permanent then uses that exiled card.",
+      "defFr": "Exilez une carte quand ce permanent arrive ; il utilise ensuite cette carte exilée.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": []
+    },
+    {
+      "en": "Improvise",
+      "fr": "Improvisation",
+      "type": "ability",
+      "hard": false,
+      "defEn": "Your artifacts can help cast this spell. Each artifact you tap pays for {1}.",
+      "defFr": "Vos artefacts peuvent aider à lancer ce sort. Chaque artefact engagé paie {1}.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": []
+    },
+    {
+      "en": "Incorporate",
+      "fr": "Incorporate",
+      "type": "action",
+      "hard": false,
+      "defEn": "",
+      "defFr": "",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [],
+      "frOk": false
+    },
+    {
+      "en": "Increment",
+      "fr": "Incrémentation",
+      "type": "ability",
+      "hard": false,
+      "defEn": "Whenever you cast a spell, if the mana spent is greater than this creature's power or toughness, put a +1/+1 counter on it.",
+      "defFr": "Chaque fois que vous lancez un sort, si le mana dépensé est supérieur à la force ou à l'endurance de cette créature, mettez un marqueur +1/+1 sur elle.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "incrementation"
+      ]
+    },
+    {
+      "en": "Incubate",
+      "fr": "Incuber",
+      "type": "action",
+      "hard": false,
+      "defEn": "Create an Incubator token with N +1/+1 counters. {2}: transform it into a Phyrexian creature.",
+      "defFr": "Créez un jeton Incubateur avec N marqueurs +1/+1. {2} : transformez-le en créature Phyrexian.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": []
+    },
+    {
+      "en": "Indestructible",
+      "fr": "Indestructible",
+      "type": "ability",
+      "hard": true,
+      "defEn": "Effects that say \"destroy\" don't destroy this permanent. Lethal damage doesn't destroy it either.",
+      "defFr": "Les effets qui disent « détruire » ne détruisent pas ce permanent. Les blessures létales non plus.",
+      "exEn": "An indestructible creature survives deathtouch and damage, but still dies to -X/-X effects (toughness 0), sacrifice or exile.",
+      "exFr": "Une créature indestructible survit au contact mortel et aux blessures, mais meurt quand même avec un effet -X/-X (endurance 0), un sacrifice ou un exil.",
+      "aliases": [
+        "indestructible",
+        "indestructibilité",
+        "ne meurt pas"
+      ]
+    },
+    {
+      "en": "Infect",
+      "fr": "Infection",
+      "type": "ability",
+      "hard": true,
+      "defEn": "This creature deals damage to creatures in the form of -1/-1 counters and to players in the form of poison counters. A player with 10 or more poison counters loses.",
+      "defFr": "Cette créature inflige ses blessures aux créatures sous forme de marqueurs -1/-1 et aux joueurs sous forme de marqueurs poison. Un joueur avec 10 marqueurs poison ou plus perd la partie.",
+      "exEn": "A 3/3 with infect hits a player: they get 3 poison counters (not a loss of life).",
+      "exFr": "Un 3/3 avec infection frappe un joueur : il reçoit 3 marqueurs poison (et ne perd pas de points de vie).",
+      "aliases": [
+        "infect",
+        "poison",
+        "poisson"
+      ]
+    },
+    {
+      "en": "Infusion",
+      "fr": "Apport",
+      "type": "ability word",
+      "hard": false,
+      "defEn": "Bonus if you gained life this turn.",
+      "defFr": "Bonus si vous avez gagné des points de vie ce tour-ci.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": []
+    },
+    {
+      "en": "Ingest",
+      "fr": "Ingestion",
+      "type": "ability",
+      "hard": false,
+      "defEn": "Whenever this creature deals combat damage to a player, that player exiles the top card of their library.",
+      "defFr": "Chaque fois que cette créature blesse un joueur, ce joueur exile la carte du dessus de sa bibliothèque.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": []
+    },
+    {
+      "en": "Inspired",
+      "fr": "Inspiration",
+      "type": "ability word",
+      "hard": false,
+      "defEn": "Triggers whenever this creature untaps.",
+      "defFr": "Se déclenche chaque fois que cette créature se dégage.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": []
+    },
+    {
+      "en": "Intensity",
+      "fr": "Intensity",
+      "type": "ability",
+      "hard": false,
+      "defEn": "",
+      "defFr": "",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [],
+      "frOk": false
+    },
+    {
+      "en": "Intimidate",
+      "fr": "Intimidation",
+      "type": "ability",
+      "hard": false,
+      "defEn": "This creature can't be blocked except by artifact creatures and/or creatures that share a color with it.",
+      "defFr": "Cette créature ne peut être bloquée que par des créatures-artefacts et/ou des créatures qui partagent une couleur avec elle.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": []
+    },
+    {
+      "en": "Investigate",
+      "fr": "Enquêter",
+      "type": "action",
+      "hard": false,
+      "defEn": "Create a Clue token: {2}, Sacrifice this artifact: Draw a card.",
+      "defFr": "Créez un jeton Indice : {2}, sacrifiez cet artefact : piochez une carte.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "enqueter",
+        "investigate",
+        "indice",
+        "clue",
+        "enquete",
+        "enquête"
+      ]
+    },
+    {
+      "en": "Islandcycling",
+      "fr": "Recyclage d'île",
+      "type": "ability",
+      "hard": false,
+      "defEn": "{Cost}, Discard this card: search your library for an Island card, reveal it, put it into your hand, then shuffle.",
+      "defFr": "{Coût}, défaussez cette carte : cherchez dans votre bibliothèque une carte d'île, révélez-la, mettez-la dans votre main, puis mélangez.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "recyclage d ile",
+        "recyclage d'ile",
+        "recyclagedile"
+      ]
+    },
+    {
+      "en": "Islandwalk",
+      "fr": "Traversée des îles",
+      "type": "ability",
+      "hard": false,
+      "defEn": "This creature can't be blocked as long as the defending player controls an Island.",
+      "defFr": "Cette créature ne peut pas être bloquée tant que le joueur défenseur contrôle une île.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "traversee des iles",
+        "traverseedesiles"
+      ]
+    },
+    {
+      "en": "Job select",
+      "fr": "Choix de job",
+      "type": "ability",
+      "hard": false,
+      "defEn": "When this Equipment enters, create a 1/1 colorless Hero creature token, then attach this Equipment to it.",
+      "defFr": "Quand cet Équipement arrive, créez un jeton de créature 1/1 incolore Héros, puis attachez-lui cet Équipement.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "choixdejob",
+        "jobselect"
+      ]
+    },
+    {
+      "en": "Join forces",
+      "fr": "Union des forces",
+      "type": "ability word",
+      "hard": false,
+      "defEn": "Each player may pay mana; the effect scales with the total paid.",
+      "defFr": "Chaque joueur peut payer du mana ; l'effet dépend du total payé.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "joinforces",
+        "uniondesforces"
+      ]
+    },
+    {
+      "en": "Jump-start",
+      "fr": "Relancez",
+      "type": "ability",
+      "hard": false,
+      "defEn": "You may cast this card from your graveyard by discarding a card as an additional cost, then exile it.",
+      "defFr": "Vous pouvez lancer cette carte depuis votre cimetière en défaussant une carte comme coût supplémentaire, puis l'exiler.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "jump start",
+        "jumpstart"
+      ]
+    },
+    {
+      "en": "Kicker",
+      "fr": "Kick",
+      "type": "ability",
+      "hard": false,
+      "defEn": "You may pay an additional cost as you cast this spell. If you do, you get a bonus effect.",
+      "defFr": "Vous pouvez payer un coût supplémentaire en lançant ce sort. Si vous le faites, vous obtenez un effet bonus.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "surcoût",
+        "surcout",
+        "kick"
+      ]
+    },
+    {
+      "en": "Kinfall",
+      "fr": "Kinfall",
+      "type": "ability word",
+      "hard": false,
+      "defEn": "",
+      "defFr": "",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [],
+      "frOk": false
+    },
+    {
+      "en": "Kinship",
+      "fr": "Parenté",
+      "type": "ability word",
+      "hard": false,
+      "defEn": "At your upkeep, look at the top card; if it shares a creature type with this creature, you may reveal it for a bonus.",
+      "defFr": "À votre entretien, regardez la carte du dessus ; si elle partage un type de créature avec cette créature, vous pouvez la révéler pour un bonus.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "parente"
+      ]
+    },
+    {
+      "en": "Landcycling",
+      "fr": "Recyclage de terrain",
+      "type": "ability",
+      "hard": false,
+      "defEn": "{Cost}, Discard this card: search your library for a land card of the stated kind, reveal it, put it into your hand, then shuffle.",
+      "defFr": "{Coût}, défaussez cette carte : cherchez dans votre bibliothèque une carte de terrain du type indiqué, révélez-la, mettez-la dans votre main, puis mélangez.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "recyclagedeterrain"
+      ]
+    },
+    {
+      "en": "Landfall",
+      "fr": "Toucheterre",
+      "type": "ability word",
+      "hard": false,
+      "defEn": "Ability word: triggers whenever a land enters the battlefield under your control. It has no rules meaning by itself.",
+      "defFr": "Mot de capacité : se déclenche chaque fois qu'un terrain arrive sur le champ de bataille sous votre contrôle. Il n'a pas de signification de règles en lui-même.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "terrain",
+        "land"
+      ]
+    },
+    {
+      "en": "Landship",
+      "fr": "Landship",
+      "type": "ability word",
+      "hard": false,
+      "defEn": "",
+      "defFr": "",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [],
+      "frOk": false
+    },
+    {
+      "en": "Landwalk",
+      "fr": "Traversée des terrains",
+      "type": "ability",
+      "hard": false,
+      "defEn": "This creature can't be blocked as long as the defending player controls a land of the stated type (swampwalk, forestwalk...).",
+      "defFr": "Cette créature ne peut pas être bloquée tant que le joueur défenseur contrôle un terrain du type indiqué (traversée des marais, des forêts...).",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "traversee des terrains",
+        "traverseedesterrains"
+      ]
+    },
+    {
+      "en": "Learn",
+      "fr": "Apprendre",
+      "type": "action",
+      "hard": false,
+      "defEn": "You may reveal a Lesson card from outside the game and put it into your hand, or discard a card to draw a card.",
+      "defFr": "Vous pouvez révéler une carte de Leçon depuis l'extérieur de la partie et la mettre dans votre main, ou vous défausser d'une carte pour en piocher une.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": []
+    },
+    {
+      "en": "Legacy",
+      "fr": "Legacy",
+      "type": "ability word",
+      "hard": false,
+      "defEn": "",
+      "defFr": "",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [],
+      "frOk": false
+    },
+    {
+      "en": "Legendary landwalk",
+      "fr": "Traversée des terrains légendaires",
+      "type": "ability",
+      "hard": false,
+      "defEn": "This creature can't be blocked as long as the defending player controls a legendary land.",
+      "defFr": "Cette créature ne peut pas être bloquée tant que le joueur défenseur contrôle un terrain légendaire.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "legendarylandwalk",
+        "traversee des terrains legendaires",
+        "traverseedesterrainslegendaires"
+      ]
+    },
+    {
+      "en": "Level Up",
+      "fr": "Montée de niveau",
+      "type": "ability",
+      "hard": false,
+      "defEn": "{Cost}: put a level counter on this permanent. Only as a sorcery. Its abilities and power/toughness change at level thresholds.",
+      "defFr": "{Coût} : mettez un marqueur « niveau » sur ce permanent. Rituel uniquement. Ses capacités et sa force/endurance changent à certains niveaux.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "levelup",
+        "montee de niveau",
+        "monteedeniveau"
+      ]
+    },
+    {
+      "en": "Lieutenant",
+      "fr": "Lieutenant",
+      "type": "ability word",
+      "hard": false,
+      "defEn": "Bonus as long as you control your commander.",
+      "defFr": "Bonus tant que vous contrôlez votre commandant.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": []
+    },
+    {
+      "en": "Lifelink",
+      "fr": "Lien de vie",
+      "type": "ability",
+      "hard": false,
+      "defEn": "Damage dealt by this creature also causes you to gain that much life.",
+      "defFr": "Les blessures infligées par cette créature vous font aussi gagner autant de points de vie.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "liendevie",
+        "lien vital",
+        "lifelink",
+        "vie",
+        "soin"
+      ]
+    },
+    {
+      "en": "Living metal",
+      "fr": "Métal vivant",
+      "type": "ability",
+      "hard": false,
+      "defEn": "During your turn, this Vehicle is also an artifact creature.",
+      "defFr": "Pendant votre tour, ce Véhicule est aussi une créature-artefact.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "livingmetal",
+        "metal vivant",
+        "metalvivant"
+      ]
+    },
+    {
+      "en": "Living weapon",
+      "fr": "Arme vivante",
+      "type": "ability",
+      "hard": false,
+      "defEn": "When this Equipment enters, create a 0/0 black Phyrexian Germ token, then attach this Equipment to it.",
+      "defFr": "Quand cet Équipement arrive, créez un jeton de créature 0/0 noire Phyrexian et Germe, puis attachez-lui cet Équipement.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "armevivante",
+        "livingweapon"
+      ]
+    },
+    {
+      "en": "Madness",
+      "fr": "Folie",
+      "type": "ability",
+      "hard": true,
+      "defEn": "If you discard this card, you may cast it by paying its madness cost instead of putting it into your graveyard.",
+      "defFr": "Si vous défaussez cette carte, vous pouvez la lancer en payant son coût de folie plutôt que de la mettre au cimetière.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": []
+    },
+    {
+      "en": "Magecraft",
+      "fr": "Maîtrise de sort",
+      "type": "ability word",
+      "hard": false,
+      "defEn": "Triggers whenever you cast or copy an instant or sorcery spell.",
+      "defFr": "Se déclenche chaque fois que vous lancez ou copiez un éphémère ou un rituel.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "maitrise de sort",
+        "maitrisedesort"
+      ]
+    },
+    {
+      "en": "Manifest",
+      "fr": "Manifester",
+      "type": "action",
+      "hard": false,
+      "defEn": "Put the top card of your library onto the battlefield face down as a 2/2 creature. If it's a creature card, you can turn it up for its mana cost.",
+      "defFr": "Mettez la carte du dessus de votre bibliothèque sur le champ de bataille face cachée comme une créature 2/2. Si c'est une créature, vous pouvez la retourner en payant son coût de mana.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": []
+    },
+    {
+      "en": "Manifest dread",
+      "fr": "Manifester l'effroi",
+      "type": "action",
+      "hard": false,
+      "defEn": "Look at the top two cards of your library, manifest one of them, and put the other into your graveyard.",
+      "defFr": "Regardez les deux cartes du dessus de votre bibliothèque, manifestez-en une et mettez l'autre dans votre cimetière.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "manifestdread",
+        "manifester l effroi",
+        "manifesterleffroi"
+      ]
+    },
+    {
+      "en": "Max speed",
+      "fr": "Vitesse maximale",
+      "type": "ability",
+      "hard": false,
+      "defEn": "As long as your speed is 4, this object has the ability that follows.",
+      "defFr": "Tant que votre vitesse est de 4, cet objet a la capacité qui suit.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "maxspeed",
+        "vitessemaximale"
+      ]
+    },
+    {
+      "en": "Mayhem",
+      "fr": "Désordre",
+      "type": "ability",
+      "hard": false,
+      "defEn": "You may cast this card from your graveyard for its mayhem cost if you discarded it this turn.",
+      "defFr": "Vous pouvez lancer cette carte depuis votre cimetière pour son coût de désordre si vous l'avez défaussée ce tour-ci.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "desordre"
+      ]
+    },
+    {
+      "en": "Megamorph",
+      "fr": "Mue majeure",
+      "type": "ability",
+      "hard": false,
+      "defEn": "Like morph: cast it face down as a 2/2 for {3}; when you turn it face up for its megamorph cost, put a +1/+1 counter on it.",
+      "defFr": "Comme la mue : lancez-la face cachée comme une créature 2/2 pour {3} ; quand vous la retournez pour son coût de mue majeure, mettez un marqueur +1/+1 dessus.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "muemajeure"
+      ]
+    },
+    {
+      "en": "Meld",
+      "fr": "Assimilation",
+      "type": "action",
+      "hard": false,
+      "defEn": "Exile two specific cards and return them combined as one oversized permanent.",
+      "defFr": "Exiler deux cartes précises et les ramener combinées en un seul permanent de grande taille.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": []
+    },
+    {
+      "en": "Melee",
+      "fr": "Mêlée",
+      "type": "ability",
+      "hard": false,
+      "defEn": "Whenever this creature attacks, it gets +1/+1 until end of turn for each opponent you attacked this combat.",
+      "defFr": "Chaque fois que cette créature attaque, elle gagne +1/+1 jusqu'à la fin du tour pour chaque adversaire attaqué pendant ce combat.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": []
+    },
+    {
+      "en": "Menace",
+      "fr": "Menace",
+      "type": "ability",
+      "hard": false,
+      "defEn": "This creature can't be blocked except by two or more creatures.",
+      "defFr": "Cette créature ne peut être bloquée que par deux créatures ou plus.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": []
+    },
+    {
+      "en": "Mentor",
+      "fr": "Mentor",
+      "type": "ability",
+      "hard": false,
+      "defEn": "Whenever this creature attacks, put a +1/+1 counter on target attacking creature with lesser power.",
+      "defFr": "Chaque fois que cette créature attaque, mettez un marqueur +1/+1 sur une créature attaquante ciblée de force inférieure.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": []
+    },
+    {
+      "en": "Metalcraft",
+      "fr": "Art des métaux",
+      "type": "ability word",
+      "hard": false,
+      "defEn": "Bonus as long as you control three or more artifacts.",
+      "defFr": "Bonus tant que vous contrôlez au moins trois artefacts.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "art des metaux",
+        "artdesmetaux"
+      ]
+    },
+    {
+      "en": "Mill",
+      "fr": "Meuler",
+      "type": "action",
+      "hard": false,
+      "defEn": "Put the top N cards of a library into its owner's graveyard.",
+      "defFr": "Mettre les N premières cartes d'une bibliothèque dans le cimetière de son propriétaire.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": []
+    },
+    {
+      "en": "Miracle",
+      "fr": "Miracle",
+      "type": "ability",
+      "hard": false,
+      "defEn": "You may cast this card for its miracle cost when you draw it, if it's the first card you drew this turn.",
+      "defFr": "Vous pouvez lancer cette carte pour son coût de miracle quand vous la piochez, si c'est la première carte que vous piochez ce tour-ci.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": []
+    },
+    {
+      "en": "Mobilize",
+      "fr": "Mobilisation",
+      "type": "ability",
+      "hard": false,
+      "defEn": "Whenever this creature attacks, create N tapped and attacking 1/1 red Warrior tokens. Sacrifice them at the next end step.",
+      "defFr": "Chaque fois que cette créature attaque, créez N jetons de créature 1/1 rouge Guerrier engagés et attaquant. Sacrifiez-les à la prochaine étape de fin de tour.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": []
+    },
+    {
+      "en": "Modular",
+      "fr": "Modularité",
+      "type": "ability",
+      "hard": false,
+      "defEn": "Enters with N +1/+1 counters. When it dies, you may put its +1/+1 counters on target artifact creature.",
+      "defFr": "Arrive avec N marqueurs +1/+1. Quand elle meurt, vous pouvez mettre ses marqueurs +1/+1 sur une créature-artefact ciblée.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "modularite"
+      ]
+    },
+    {
+      "en": "Monstrosity",
+      "fr": "Monstruosité",
+      "type": "action",
+      "hard": false,
+      "defEn": "If this creature isn't monstrous, put N +1/+1 counters on it and it becomes monstrous.",
+      "defFr": "Si cette créature n'est pas monstrueuse, mettez N marqueurs +1/+1 sur elle et elle devient monstrueuse.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "monstruosite"
+      ]
+    },
+    {
+      "en": "Morbid",
+      "fr": "Morbidité",
+      "type": "ability word",
+      "hard": false,
+      "defEn": "Bonus if a creature died this turn.",
+      "defFr": "Bonus si une créature est morte ce tour-ci.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "morbidite"
+      ]
+    },
+    {
+      "en": "More Than Meets the Eye",
+      "fr": "Bien plus qu'il n'y paraît",
+      "type": "ability",
+      "hard": false,
+      "defEn": "You may cast this card converted by paying its alternative cost.",
+      "defFr": "Vous pouvez lancer cette carte convertie en payant son coût alternatif.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "morethanmeetstheeye",
+        "plusfortquelesapparences",
+        "Plus fort que les apparences"
+      ]
+    },
+    {
+      "en": "Morph",
+      "fr": "Mue",
+      "type": "ability",
+      "hard": true,
+      "defEn": "You may cast this card face down as a 2/2 creature for {3}. Turn it face up any time for its morph cost.",
+      "defFr": "Vous pouvez lancer cette carte face cachée comme une créature 2/2 pour {3}. Retournez-la face visible à tout moment en payant son coût de mue.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": []
+    },
+    {
+      "en": "Mountaincycling",
+      "fr": "Recyclage de montagne",
+      "type": "ability",
+      "hard": false,
+      "defEn": "{Cost}, Discard this card: search your library for a Mountain card, reveal it, put it into your hand, then shuffle.",
+      "defFr": "{Coût}, défaussez cette carte : cherchez dans votre bibliothèque une carte de montagne, révélez-la, mettez-la dans votre main, puis mélangez.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "recyclagedemontagne"
+      ]
+    },
+    {
+      "en": "Mountainwalk",
+      "fr": "Traversée des montagnes",
+      "type": "ability",
+      "hard": false,
+      "defEn": "This creature can't be blocked as long as the defending player controls a Mountain.",
+      "defFr": "Cette créature ne peut pas être bloquée tant que le joueur défenseur contrôle une montagne.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "traversee des montagnes",
+        "traverseedesmontagnes"
+      ]
+    },
+    {
+      "en": "Multikicker",
+      "fr": "Kick multiple",
+      "type": "ability",
+      "hard": false,
+      "defEn": "Like kicker, but you may pay the additional cost any number of times.",
+      "defFr": "Comme le kick, mais vous pouvez payer le coût supplémentaire autant de fois que vous voulez.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "kickmultiple"
+      ]
+    },
+    {
+      "en": "Mutate",
+      "fr": "Mutation",
+      "type": "ability",
+      "hard": true,
+      "defEn": "You may cast this by paying its mutate cost, merging it over or under a non-Human creature you own. The merged creature has all abilities.",
+      "defFr": "Vous pouvez la lancer en payant son coût de mutation, en la fusionnant au-dessus ou en dessous d'une créature non-Humain que vous possédez. La créature fusionnée a toutes les capacités.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": []
+    },
+    {
+      "en": "Myriad",
+      "fr": "Myriade",
+      "type": "ability",
+      "hard": false,
+      "defEn": "Whenever this attacks, for each other opponent create a token copy tapped and attacking that player. Exile the tokens at end of combat.",
+      "defFr": "Chaque fois que cette créature attaque, créez pour chaque autre adversaire une copie-jeton engagée et attaquant ce joueur. Exilez les jetons à la fin du combat.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": []
+    },
+    {
+      "en": "Nightbound",
+      "fr": "Nocturne",
+      "type": "ability",
+      "hard": true,
+      "defEn": "This is the night side. It transforms back when it becomes day (when a player casts two or more spells in their own turn).",
+      "defFr": "Face « nuit ». Elle se retransforme quand il devient jour (quand un joueur lance deux sorts ou plus pendant son propre tour).",
+      "exEn": "",
+      "exFr": "",
+      "aliases": []
+    },
+    {
+      "en": "Ninjutsu",
+      "fr": "Ninjutsu",
+      "type": "ability",
+      "hard": true,
+      "defEn": "{Cost}, Return an unblocked attacker you control to hand: Put this card onto the battlefield from your hand tapped and attacking.",
+      "defFr": "{Coût}, renvoyez dans votre main un attaquant non bloqué que vous contrôlez : mettez cette carte de votre main sur le champ de bataille engagée et attaquante.",
+      "exEn": "Your 1/1 attacker isn't blocked: return it, put your ninja onto the battlefield attacking. It's never declared as an attacker, so attack triggers don't fire, but its combat damage triggers do.",
+      "exFr": "Votre attaquant 1/1 n'est pas bloqué : renvoyez-le en main et mettez votre ninja attaquant. Il n'a jamais été déclaré attaquant (pas de déclencheurs « quand attaque »), mais ses déclencheurs de blessures de combat fonctionnent.",
+      "aliases": [
+        "ninjutsu",
+        "ninja"
+      ]
+    },
+    {
+      "en": "Nonbasic landwalk",
+      "fr": "Traversée des terrains non basiques",
+      "type": "ability",
+      "hard": false,
+      "defEn": "This creature can't be blocked as long as the defending player controls a nonbasic land.",
+      "defFr": "Cette créature ne peut pas être bloquée tant que le joueur défenseur contrôle un terrain non basique.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "nonbasiclandwalk",
+        "traversee des terrains non basiques",
+        "traverseedesterrainsnonbasiques"
+      ]
+    },
+    {
+      "en": "Offering",
+      "fr": "Offrande",
+      "type": "ability",
+      "hard": true,
+      "defEn": "You may cast this card any time you could cast an instant by sacrificing a creature of the stated type and paying the difference in mana costs.",
+      "defFr": "Vous pouvez lancer cette carte quand vous le pourriez avec un éphémère en sacrifiant une créature du type indiqué et en payant la différence de coût.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": []
+    },
+    {
+      "en": "Offspring",
+      "fr": "Progéniture",
+      "type": "ability",
+      "hard": false,
+      "defEn": "You may pay an additional cost as you cast this spell. If you do, when it enters, create a 1/1 token copy of it.",
+      "defFr": "Vous pouvez payer un coût supplémentaire en lançant ce sort. Si vous le faites, quand il arrive, créez une copie-jeton 1/1 de ce permanent.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "progeniture"
+      ]
+    },
+    {
+      "en": "Open an Attraction",
+      "fr": "Ouvrir une attraction",
+      "type": "action",
+      "hard": false,
+      "defEn": "Put the top card of your Attraction deck onto the battlefield.",
+      "defFr": "Mettre la carte du dessus de votre deck d'Attractions sur le champ de bataille.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "openanattraction",
+        "ouvriruneattraction"
+      ]
+    },
+    {
+      "en": "Opus",
+      "fr": "Opus",
+      "type": "ability word",
+      "hard": false,
+      "defEn": "Triggers when you cast an instant or sorcery; the effect is bigger if five or more mana was spent.",
+      "defFr": "Se déclenche quand vous lancez un éphémère ou un rituel ; l'effet est plus grand si au moins cinq manas ont été dépensés.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": []
+    },
+    {
+      "en": "Outlast",
+      "fr": "Résilience",
+      "type": "ability",
+      "hard": false,
+      "defEn": "{Cost}, {T}: put a +1/+1 counter on this creature. Only as a sorcery.",
+      "defFr": "{Coût}, {T} : mettez un marqueur +1/+1 sur cette créature. Rituel uniquement.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "resilience"
+      ]
+    },
+    {
+      "en": "Overload",
+      "fr": "Surcharge",
+      "type": "ability",
+      "hard": false,
+      "defEn": "You may cast this spell for its overload cost. If you do, change each \"target\" in its text to \"each\".",
+      "defFr": "Vous pouvez lancer ce sort pour son coût de surcharge. Si vous le faites, remplacez chaque « ciblé » de son texte par « chaque ».",
+      "exEn": "",
+      "exFr": "",
+      "aliases": []
+    },
+    {
+      "en": "Pack tactics",
+      "fr": "Tactique de meute",
+      "type": "ability word",
+      "hard": false,
+      "defEn": "Triggers if you attacked with creatures with total power 6 or greater this combat.",
+      "defFr": "Se déclenche si vous avez attaqué avec des créatures de force totale 6 ou plus pendant ce combat.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "packtactics",
+        "tactiquedemeute"
+      ]
+    },
+    {
+      "en": "Paradigm",
+      "fr": "Paradigme",
+      "type": "ability",
+      "hard": false,
+      "defEn": "After this spell resolves for the first time, you may copy it from exile at the start of each of your precombat main phases.",
+      "defFr": "Après sa première résolution, vous pouvez en lancer une copie depuis l'exil au début de chacune de vos phases principales précombat.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": []
+    },
+    {
+      "en": "Paradox",
+      "fr": "Paradoxe",
+      "type": "ability word",
+      "hard": false,
+      "defEn": "Triggers whenever you cast a spell from anywhere other than your hand.",
+      "defFr": "Se déclenche chaque fois que vous lancez un sort depuis un endroit autre que votre main.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": []
+    },
+    {
+      "en": "Parley",
+      "fr": "Pourparler",
+      "type": "ability word",
+      "hard": false,
+      "defEn": "Each player reveals the top card of their library, then draws it; nonland cards matter.",
+      "defFr": "Chaque joueur révèle la carte du dessus de sa bibliothèque, puis la pioche ; les cartes non-terrain comptent.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": []
+    },
+    {
+      "en": "Partner",
+      "fr": "Partenariat",
+      "type": "ability",
+      "hard": false,
+      "defEn": "In Commander, you can have two commanders if both have partner.",
+      "defFr": "En Commander, vous pouvez avoir deux commandants si les deux ont partenaire.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "partner",
+        "partenaire",
+        "commandant"
+      ]
+    },
+    {
+      "en": "Partner with",
+      "fr": "Partenariat avec",
+      "type": "ability",
+      "hard": false,
+      "defEn": "Partner variant: you can have two commanders if they name each other. When this enters, a player may search their library for the named card.",
+      "defFr": "Variante de partner : vous pouvez avoir deux commandants s'ils se nomment mutuellement. Quand il arrive, un joueur peut chercher dans sa bibliothèque la carte nommée.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "partenariatavec",
+        "partnerwith"
+      ]
+    },
+    {
+      "en": "Persist",
+      "fr": "Persistance",
+      "type": "ability",
+      "hard": true,
+      "defEn": "When this creature dies, if it had no -1/-1 counters on it, return it to the battlefield under its owner's control with a -1/-1 counter on it.",
+      "defFr": "Quand cette créature meurt, si elle n'avait aucun marqueur -1/-1, ramenez-la sur le champ de bataille sous le contrôle de son propriétaire avec un marqueur -1/-1.",
+      "exEn": "A 3/3 with persist dies: it returns as a 2/2. The second time it dies, it stays dead.",
+      "exFr": "Un 3/3 avec persistance meurt : il revient en 2/2. À sa deuxième mort, il reste mort.",
+      "aliases": [
+        "persist",
+        "persistance",
+        "revient"
+      ]
+    },
+    {
+      "en": "Phasing",
+      "fr": "Déphasage",
+      "type": "ability",
+      "hard": true,
+      "defEn": "This permanent phases in or out during its controller's untap step. While phased out, it's treated as though it doesn't exist.",
+      "defFr": "Ce permanent passe en phase ou hors phase pendant l'étape de dégagement de son contrôleur. Hors phase, il est considéré comme n'existant pas.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "dephasage"
+      ]
+    },
+    {
+      "en": "Plainscycling",
+      "fr": "Recyclage de plaine",
+      "type": "ability",
+      "hard": false,
+      "defEn": "{Cost}, Discard this card: search your library for a Plains card, reveal it, put it into your hand, then shuffle.",
+      "defFr": "{Coût}, défaussez cette carte : cherchez dans votre bibliothèque une carte de plaine, révélez-la, mettez-la dans votre main, puis mélangez.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "recyclagedeplaine"
+      ]
+    },
+    {
+      "en": "Plainswalk",
+      "fr": "Traversée des plaines",
+      "type": "ability",
+      "hard": false,
+      "defEn": "This creature can't be blocked as long as the defending player controls a Plains.",
+      "defFr": "Cette créature ne peut pas être bloquée tant que le joueur défenseur contrôle une plaine.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "traversee des plaines",
+        "traverseedesplaines"
+      ]
+    },
+    {
+      "en": "Planeswalk",
+      "fr": "Transplaner",
+      "type": "action",
+      "hard": false,
+      "defEn": "Planechase: leave the current plane and go to another one.",
+      "defFr": "Planechase : quitter le plan actuel pour aller sur un autre.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": []
+    },
+    {
+      "en": "Play",
+      "fr": "Jouer",
+      "type": "action",
+      "hard": false,
+      "defEn": "Play a land (as a special action) or cast a spell.",
+      "defFr": "Jouer un terrain (action spéciale) ou lancer un sort.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": []
+    },
+    {
+      "en": "Plot",
+      "fr": "Complot",
+      "type": "action",
+      "hard": false,
+      "defEn": "Pay the plot cost to exile this card from your hand. Later, cast it for free during one of your main phases.",
+      "defFr": "Payez le coût de complot pour exiler cette carte de votre main. Plus tard, lancez-la gratuitement pendant l'une de vos phases principales.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": []
+    },
+    {
+      "en": "Poisonous",
+      "fr": "Empoisonnement",
+      "type": "ability",
+      "hard": false,
+      "defEn": "Whenever this creature deals combat damage to a player, that player gets N poison counters.",
+      "defFr": "Chaque fois que cette créature inflige des blessures de combat à un joueur, ce joueur reçoit N marqueurs poison.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": []
+    },
+    {
+      "en": "Populate",
+      "fr": "Peupler",
+      "type": "action",
+      "hard": false,
+      "defEn": "Create a token that's a copy of a creature token you control.",
+      "defFr": "Créer un jeton qui est une copie d'un jeton de créature que vous contrôlez.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": []
+    },
+    {
+      "en": "Power-up",
+      "fr": "Pouvoir",
+      "type": "ability",
+      "hard": false,
+      "defEn": "An activated ability that costs less the turn this permanent enters, and can be activated only once.",
+      "defFr": "Capacité activée dont le coût est réduit le tour où ce permanent arrive, et qui ne peut être activée qu'une seule fois.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "power up",
+        "powerup"
+      ]
+    },
+    {
+      "en": "Prepared",
+      "fr": "Préparée",
+      "type": "action",
+      "hard": false,
+      "defEn": "While a creature is prepared, you may cast a copy of its spell; doing so unprepares it.",
+      "defFr": "Tant qu'une créature est préparée, vous pouvez lancer une copie de son sort ; cela la déprépare.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "preparee"
+      ]
+    },
+    {
+      "en": "Proliferate",
+      "fr": "Proliférer",
+      "type": "action",
+      "hard": true,
+      "defEn": "Choose any number of permanents and/or players with counters, then give each another counter of each kind already there.",
+      "defFr": "Choisissez un nombre quelconque de permanents et/ou de joueurs ayant des marqueurs, puis donnez-leur un marqueur supplémentaire de chaque type qu'ils ont déjà.",
+      "exEn": "A planeswalker with 3 loyalty becomes 4; your creature with a +1/+1 counter gets another; an opponent with poison counters gets one more. You choose what to include: you can skip your own -1/-1 counters.",
+      "exFr": "Un planeswalker à 3 loyauté passe à 4 ; votre créature avec un marqueur +1/+1 en reçoit un autre ; un adversaire avec des marqueurs poison en reçoit un de plus. Vous choisissez les cibles : vous pouvez ignorer vos propres marqueurs -1/-1.",
+      "aliases": [
+        "proliferer",
+        "proliferate",
+        "marqueurs",
+        "counters"
+      ]
+    },
+    {
+      "en": "Protection",
+      "fr": "Protection",
+      "type": "ability",
+      "hard": true,
+      "defEn": "Can't be Damaged, Enchanted/Equipped, Blocked or Targeted by anything with the stated quality (DEBT).",
+      "defFr": "Ne peut être ni Blessé, ni Enchanté/Équipé, ni Bloqué, ni Ciblé par une source ayant la qualité indiquée (moyen mnémotechnique anglais : DEBT).",
+      "exEn": "A creature with protection from red can't be blocked by red creatures and can't be targeted by Lightning Bolt; red damage to it is prevented.",
+      "exFr": "Une créature avec protection contre le rouge ne peut pas être bloquée par des créatures rouges, ni ciblée par Foudre ; les blessures rouges qu'elle devrait subir sont empêchées.",
+      "aliases": [
+        "protection",
+        "pro rouge",
+        "pro"
+      ]
+    },
+    {
+      "en": "Prototype",
+      "fr": "Prototype",
+      "type": "ability",
+      "hard": false,
+      "defEn": "You may cast this card as a smaller prototype, with its own mana cost and power/toughness.",
+      "defFr": "Vous pouvez lancer cette carte sous sa forme prototype, plus petite, avec son propre coût de mana et sa propre force/endurance.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": []
+    },
+    {
+      "en": "Provoke",
+      "fr": "Provocation",
+      "type": "ability",
+      "hard": false,
+      "defEn": "Whenever this creature attacks, you may have target creature the defending player controls untap and block it if able.",
+      "defFr": "Chaque fois que cette créature attaque, vous pouvez forcer une créature ciblée du défenseur à se dégager et à la bloquer si elle le peut.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": []
+    },
+    {
+      "en": "Prowess",
+      "fr": "Prouesse",
+      "type": "ability",
+      "hard": false,
+      "defEn": "Whenever you cast a noncreature spell, this creature gets +1/+1 until end of turn.",
+      "defFr": "Chaque fois que vous lancez un sort non-créature, cette créature gagne +1/+1 jusqu'à la fin du tour.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "prowess"
+      ]
+    },
+    {
+      "en": "Prowl",
+      "fr": "Incursion",
+      "type": "ability",
+      "hard": false,
+      "defEn": "You may cast this spell for its prowl cost if a creature of the stated type dealt combat damage to a player this turn.",
+      "defFr": "Vous pouvez lancer ce sort pour son coût d'incursion si une créature du type indiqué a infligé des blessures de combat à un joueur ce tour-ci.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": []
+    },
+    {
+      "en": "Radiance",
+      "fr": "Irradiance",
+      "type": "ability word",
+      "hard": false,
+      "defEn": "Affects the target creature and each other creature that shares a color with it.",
+      "defFr": "Affecte la créature ciblée et chaque autre créature qui partage une couleur avec elle.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": []
+    },
+    {
+      "en": "Raid",
+      "fr": "Saccage",
+      "type": "ability word",
+      "hard": false,
+      "defEn": "Bonus if you attacked this turn.",
+      "defFr": "Bonus si vous avez attaqué ce tour-ci.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": []
+    },
+    {
+      "en": "Rally",
+      "fr": "Ralliement",
+      "type": "ability word",
+      "hard": false,
+      "defEn": "Triggers whenever this creature or another Ally enters under your control.",
+      "defFr": "Se déclenche chaque fois que cette créature ou un autre Allié arrive sous votre contrôle.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": []
+    },
+    {
+      "en": "Rampage",
+      "fr": "Sauvagerie",
+      "type": "ability",
+      "hard": false,
+      "defEn": "Whenever this creature becomes blocked, it gets +N/+N until end of turn for each creature blocking it beyond the first.",
+      "defFr": "Chaque fois que cette créature est bloquée, elle gagne +N/+N jusqu'à la fin du tour pour chaque créature qui la bloque au-delà de la première.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": []
+    },
+    {
+      "en": "Ravenous",
+      "fr": "Voracité",
+      "type": "ability",
+      "hard": false,
+      "defEn": "Enters with X +1/+1 counters. If X is 5 or more, draw a card when it enters.",
+      "defFr": "Arrive avec X marqueurs +1/+1. Si X vaut 5 ou plus, piochez une carte quand elle arrive.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "voracite"
+      ]
+    },
+    {
+      "en": "Reach",
+      "fr": "Portée",
+      "type": "ability",
+      "hard": false,
+      "defEn": "This creature can block creatures with flying.",
+      "defFr": "Cette créature peut bloquer les créatures avec le vol.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "portee",
+        "reach",
+        "atteindre"
+      ]
+    },
+    {
+      "en": "Read Ahead",
+      "fr": "Lecture rapide",
+      "type": "ability",
+      "hard": false,
+      "defEn": "Saga: as it enters, choose a chapter and start with that many lore counters, skipping earlier chapters.",
+      "defFr": "Saga : en arrivant, choisissez un chapitre et commencez avec autant de marqueurs « sapience », en ignorant les chapitres précédents.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "lecturerapide",
+        "readahead"
+      ]
+    },
+    {
+      "en": "Rebound",
+      "fr": "Rebond",
+      "type": "ability",
+      "hard": true,
+      "defEn": "If you cast this spell from your hand, exile it as it resolves. At your next upkeep, you may cast it from exile for free.",
+      "defFr": "Si vous lancez ce sort depuis votre main, exilez-le à sa résolution. À votre prochain entretien, vous pouvez le lancer gratuitement depuis l'exil.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": []
+    },
+    {
+      "en": "Reconfigure",
+      "fr": "Reconfiguration",
+      "type": "ability",
+      "hard": false,
+      "defEn": "{Cost}: attach to target creature you control, or unattach it. It's not a creature while attached. Only as a sorcery.",
+      "defFr": "{Coût} : attachez à une créature ciblée que vous contrôlez, ou détachez-la. Elle n'est pas une créature tant qu'elle est attachée. Rituel uniquement.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": []
+    },
+    {
+      "en": "Recover",
+      "fr": "Recouvrement",
+      "type": "ability",
+      "hard": false,
+      "defEn": "When a creature is put into your graveyard from the battlefield, you may pay the recover cost to return this card to your hand; otherwise exile it.",
+      "defFr": "Quand une créature est mise dans votre cimetière depuis le champ de bataille, vous pouvez payer le coût de recouvrement pour remettre cette carte dans votre main ; sinon exilez-la.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": []
+    },
+    {
+      "en": "Recruit",
+      "fr": "Recruter",
+      "type": "action",
+      "hard": false,
+      "defEn": "Draw a card, then discard a card. If you discarded a nonland card, create a 1/1 white Human Soldier token.",
+      "defFr": "Piochez une carte puis défaussez-en une. Si c'était une carte non-terrain, créez un jeton 1/1 blanc Humain Soldat.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": []
+    },
+    {
+      "en": "Regenerate",
+      "fr": "Régénérer",
+      "type": "action",
+      "hard": false,
+      "defEn": "The next time this permanent would be destroyed this turn, instead tap it, remove all damage from it and remove it from combat.",
+      "defFr": "La prochaine fois que ce permanent devrait être détruit ce tour-ci, engagez-le à la place, retirez-lui ses blessures et retirez-le du combat.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "regenerer"
+      ]
+    },
+    {
+      "en": "Reinforce",
+      "fr": "Renfort",
+      "type": "ability",
+      "hard": false,
+      "defEn": "{Cost}, Discard this card: put N +1/+1 counters on target creature.",
+      "defFr": "{Coût}, défaussez cette carte : mettez N marqueurs +1/+1 sur une créature ciblée.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": []
+    },
+    {
+      "en": "Renew",
+      "fr": "Renouveau",
+      "type": "ability word",
+      "hard": false,
+      "defEn": "{Cost}, Exile this card from your graveyard: get an effect. Usually only as a sorcery.",
+      "defFr": "{Coût}, exilez cette carte de votre cimetière : obtenez un effet. En général, uniquement à vitesse de rituel.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": []
+    },
+    {
+      "en": "Renown",
+      "fr": "Réputation",
+      "type": "ability",
+      "hard": false,
+      "defEn": "When this creature deals combat damage to a player, if it isn't renowned, put N +1/+1 counters on it and it becomes renowned.",
+      "defFr": "Quand cette créature blesse un joueur, si elle n'est pas réputation, mettez N marqueurs +1/+1 sur elle et elle devient réputation.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "reputation"
+      ]
+    },
+    {
+      "en": "Repartee",
+      "fr": "Riposte",
+      "type": "ability word",
+      "hard": false,
+      "defEn": "Triggers whenever you cast an instant or sorcery spell that targets a creature.",
+      "defFr": "Se déclenche chaque fois que vous lancez un éphémère ou un rituel qui cible une créature.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": []
+    },
+    {
+      "en": "Replicate",
+      "fr": "Duplication",
+      "type": "ability",
+      "hard": false,
+      "defEn": "As you cast this spell, you may pay its replicate cost any number of times. When you cast it, copy it for each time you paid.",
+      "defFr": "En lançant ce sort, vous pouvez payer son coût de duplication autant de fois que vous voulez. Quand vous le lancez, copiez-le une fois par paiement.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": []
+    },
+    {
+      "en": "Retrace",
+      "fr": "Pistage",
+      "type": "ability",
+      "hard": false,
+      "defEn": "You may cast this card from your graveyard by discarding a land card as an additional cost.",
+      "defFr": "Vous pouvez lancer cette carte depuis votre cimetière en défaussant une carte de terrain comme coût supplémentaire.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": []
+    },
+    {
+      "en": "Reveal",
+      "fr": "Révéler",
+      "type": "action",
+      "hard": false,
+      "defEn": "Show a card to all players without changing zones.",
+      "defFr": "Montrer une carte à tous les joueurs sans changer de zone.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "reveler"
+      ]
+    },
+    {
+      "en": "Revolt",
+      "fr": "Révolte",
+      "type": "ability word",
+      "hard": false,
+      "defEn": "Bonus if a permanent left the battlefield under your control this turn.",
+      "defFr": "Bonus si un permanent a quitté le champ de bataille sous votre contrôle ce tour-ci.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "revolte"
+      ]
+    },
+    {
+      "en": "Riot",
+      "fr": "Émeute",
+      "type": "ability",
+      "hard": false,
+      "defEn": "This creature enters with your choice of a +1/+1 counter or haste.",
+      "defFr": "Cette créature arrive avec, au choix, un marqueur +1/+1 ou la célérité.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "emeute"
+      ]
+    },
+    {
+      "en": "Ripple",
+      "fr": "Remous",
+      "type": "ability",
+      "hard": false,
+      "defEn": "When you cast this spell, you may reveal the top N cards of your library and cast any with the same name for free.",
+      "defFr": "Quand vous lancez ce sort, vous pouvez révéler les N premières cartes de votre bibliothèque et lancer gratuitement celles du même nom.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": []
+    },
+    {
+      "en": "Role token",
+      "fr": "Jeton Rôle",
+      "type": "action",
+      "hard": false,
+      "defEn": "Role: an Aura token subtype. A creature can have only one Role you control; a new one replaces the old.",
+      "defFr": "Rôle : un sous-type de jeton d'Aura. Une créature ne peut avoir qu'un seul Rôle que vous contrôlez ; un nouveau remplace l'ancien.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "jeton role",
+        "jetonrole",
+        "roletoken"
+      ]
+    },
+    {
+      "en": "Roll to Visit Your Attractions",
+      "fr": "Lancer un dé pour visiter vos attractions",
+      "type": "action",
+      "hard": false,
+      "defEn": "Roll a six-sided die to trigger the Visit abilities of your Attractions.",
+      "defFr": "Lancer un dé à six faces pour déclencher les capacités visite de vos Attractions.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "lancer un de pour visiter vos attractions",
+        "lancerundepourvisitervosattractions",
+        "rolltovisityourattractions"
+      ]
+    },
+    {
+      "en": "Sacrifice",
+      "fr": "Sacrifier",
+      "type": "action",
+      "hard": false,
+      "defEn": "Move a permanent you control to the graveyard. Indestructible doesn't prevent it.",
+      "defFr": "Mettre dans le cimetière un permanent que vous contrôlez. L'indestructible ne l'empêche pas.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": []
+    },
+    {
+      "en": "Saddle",
+      "fr": "Seller",
+      "type": "ability",
+      "hard": false,
+      "defEn": "Tap creatures you control with total power N or more: this Mount becomes saddled until end of turn. Only as a sorcery.",
+      "defFr": "Engagez des créatures que vous contrôlez de force totale N ou plus : cette Monture devient sellée jusqu'à la fin du tour. Rituel uniquement.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": []
+    },
+    {
+      "en": "Scavenge",
+      "fr": "Récupération",
+      "type": "ability",
+      "hard": false,
+      "defEn": "{Cost}, Exile this card from your graveyard: put +1/+1 counters equal to its power on target creature. Only as a sorcery.",
+      "defFr": "{Coût}, exilez cette carte de votre cimetière : mettez sur une créature ciblée des marqueurs +1/+1 égaux à sa force. Rituel uniquement.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "recuperation"
+      ]
+    },
+    {
+      "en": "Scry",
+      "fr": "Regard",
+      "type": "action",
+      "hard": false,
+      "defEn": "Look at the top N cards of your library, then put any number on the bottom and the rest on top in any order.",
+      "defFr": "Regardez les N cartes du dessus de votre bibliothèque, puis mettez-en autant que vous voulez sous la bibliothèque et le reste au-dessus dans l'ordre de votre choix.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "scry",
+        "regarder",
+        "prévoir"
+      ]
+    },
+    {
+      "en": "Secret council",
+      "fr": "Conseil secret",
+      "type": "ability word",
+      "hard": false,
+      "defEn": "Each player secretly votes for a player, then the votes are revealed.",
+      "defFr": "Chaque joueur vote en secret pour un joueur, puis les votes sont révélés.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "conseilsecret",
+        "secretcouncil"
+      ]
+    },
+    {
+      "en": "Seek",
+      "fr": "Seek",
+      "type": "action",
+      "hard": false,
+      "defEn": "Alchemy: put a random card that matches the description from your library into your hand.",
+      "defFr": "Alchemy : mettez dans votre main une carte aléatoire de votre bibliothèque correspondant à la description.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [],
+      "frOk": false
+    },
+    {
+      "en": "Seek out",
+      "fr": "Découvrir",
+      "type": "ability word",
+      "hard": false,
+      "defEn": "Triggers whenever you draw your second card each turn.",
+      "defFr": "Se déclenche chaque fois que vous piochez votre deuxième carte du tour.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "decouvrir",
+        "seekout"
+      ]
+    },
+    {
+      "en": "Set in motion",
+      "fr": "Mettre à exécution",
+      "type": "action",
+      "hard": false,
+      "defEn": "Archenemy: turn a scheme card face up and carry out its effect.",
+      "defFr": "Archenemy : retourner une carte de machination face visible et en appliquer l'effet.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "mettre a execution",
+        "mettreaexecution",
+        "setinmotion"
+      ]
+    },
+    {
+      "en": "Shadow",
+      "fr": "Distorsion",
+      "type": "ability",
+      "hard": false,
+      "defEn": "This creature can block or be blocked only by creatures with shadow.",
+      "defFr": "Cette créature ne peut bloquer ou être bloquée que par des créatures avec l'distorsion.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": []
+    },
+    {
+      "en": "Shroud",
+      "fr": "Linceul",
+      "type": "ability",
+      "hard": false,
+      "defEn": "This permanent or player can't be the target of any spells or abilities, including yours.",
+      "defFr": "Ce permanent ou ce joueur ne peut être la cible d'aucun sort ni d'aucune capacité, même les vôtres.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "shroud",
+        "suaire"
+      ]
+    },
+    {
+      "en": "Shuffle",
+      "fr": "Mélanger",
+      "type": "action",
+      "hard": false,
+      "defEn": "Randomize the order of the cards in a library.",
+      "defFr": "Mettre au hasard l'ordre des cartes d'une bibliothèque.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "melanger"
+      ]
+    },
+    {
+      "en": "Skulk",
+      "fr": "Furtivité",
+      "type": "ability",
+      "hard": false,
+      "defEn": "This creature can't be blocked by creatures with greater power.",
+      "defFr": "Cette créature ne peut pas être bloquée par des créatures de force supérieure à la sienne.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "furtivite"
+      ]
+    },
+    {
+      "en": "Slivercycling",
+      "fr": "Recyclage de slivoïde",
+      "type": "ability",
+      "hard": false,
+      "defEn": "{Cost}, Discard this card: search your library for a Sliver card, reveal it, put it into your hand, then shuffle.",
+      "defFr": "{Coût}, défaussez cette carte : cherchez dans votre bibliothèque une carte de Slivoïde, révélez-la, mettez-la dans votre main, puis mélangez.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "recyclage de slivoide",
+        "recyclagedeslivoide"
+      ]
+    },
+    {
+      "en": "Sneak",
+      "fr": "Infiltration",
+      "type": "ability",
+      "hard": false,
+      "defEn": "During your declare blockers step, you may cast this spell for its sneak cost by returning an unblocked creature you control to hand.",
+      "defFr": "Pendant votre étape de déclaration des bloqueurs, vous pouvez lancer ce sort pour son coût d'infiltration en renvoyant dans votre main une créature non bloquée que vous contrôlez.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": []
+    },
+    {
+      "en": "Solved",
+      "fr": "Résolue",
+      "type": "ability",
+      "hard": false,
+      "defEn": "Case cards: the ability that follows applies once the Case is solved.",
+      "defFr": "Cartes d'Affaire : la capacité qui suit s'applique une fois l'Affaire résolue.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "resolue"
+      ]
+    },
+    {
+      "en": "Soulbond",
+      "fr": "Association d'âmes",
+      "type": "ability",
+      "hard": false,
+      "defEn": "You may pair this creature with another unpaired creature when either enters. While paired, both have the stated abilities.",
+      "defFr": "Vous pouvez associer cette créature à une autre créature non associée quand l'une d'elles arrive. Tant qu'elles sont associées, elles ont les capacités indiquées.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "association d ames",
+        "association d'ames",
+        "associationdames"
+      ]
+    },
+    {
+      "en": "Soulshift",
+      "fr": "Transmigration",
+      "type": "ability",
+      "hard": false,
+      "defEn": "When this creature dies, you may return target Spirit card with mana value N or less from your graveyard to your hand.",
+      "defFr": "Quand cette créature meurt, vous pouvez renvoyer dans votre main une carte d'Esprit ciblée de coût converti N ou moins depuis votre cimetière.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": []
+    },
+    {
+      "en": "Space Sculptor",
+      "fr": "Sculpteur d'espace",
+      "type": "ability",
+      "hard": false,
+      "defEn": "Special keyword on one card (Space Beleren) that gives creatures sector designations.",
+      "defFr": "Mot-clé propre à une seule carte (Space Beleren) qui donne des désignations de secteur aux créatures.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": []
+    },
+    {
+      "en": "Specialize",
+      "fr": "Specialize",
+      "type": "ability",
+      "hard": false,
+      "defEn": "Alchemy: pay the cost and discard a card to turn this card into one of its specialized versions.",
+      "defFr": "Alchemy : payez le coût et défaussez une carte pour transformer cette carte en l'une de ses versions spécialisées.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [],
+      "frOk": false
+    },
+    {
+      "en": "Spectacle",
+      "fr": "Spectacle",
+      "type": "ability",
+      "hard": false,
+      "defEn": "You may cast this spell for its spectacle cost if an opponent lost life this turn.",
+      "defFr": "Vous pouvez lancer ce sort pour son coût de spectacle si un adversaire a perdu des points de vie ce tour-ci.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": []
+    },
+    {
+      "en": "Spell mastery",
+      "fr": "Sorcellerie",
+      "type": "ability word",
+      "hard": false,
+      "defEn": "Bonus if there are two or more instant and/or sorcery cards in your graveyard.",
+      "defFr": "Bonus s'il y a au moins deux cartes d'éphémère et/ou de rituel dans votre cimetière.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "spellmastery"
+      ]
+    },
+    {
+      "en": "Splice",
+      "fr": "Imprégnation",
+      "type": "ability",
+      "hard": true,
+      "defEn": "As you cast an Arcane spell, you may reveal this card from your hand and pay its splice cost to add its text to that spell.",
+      "defFr": "En lançant un sort d'Arcane, vous pouvez révéler cette carte de votre main et payer son coût d'imprégnation pour ajouter son texte à ce sort.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "impregnation"
+      ]
+    },
+    {
+      "en": "Split second",
+      "fr": "Fraction de seconde",
+      "type": "ability",
+      "hard": true,
+      "defEn": "As long as this spell is on the stack, players can't cast spells or activate abilities that aren't mana abilities.",
+      "defFr": "Tant que ce sort est sur la pile, les joueurs ne peuvent ni lancer de sorts ni activer de capacités autres que des capacités de mana.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "fractiondeseconde",
+        "splitsecond"
+      ]
+    },
+    {
+      "en": "Spree",
+      "fr": "Impétuosité",
+      "type": "ability",
+      "hard": false,
+      "defEn": "Choose one or more modes and pay each chosen mode's additional cost.",
+      "defFr": "Choisissez un ou plusieurs modes et payez le coût supplémentaire de chacun.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "impetuosite"
+      ]
+    },
+    {
+      "en": "Squad",
+      "fr": "Escouade",
+      "type": "ability",
+      "hard": false,
+      "defEn": "As you cast this spell, you may pay its squad cost any number of times. When it enters, create that many token copies of it.",
+      "defFr": "En lançant ce sort, vous pouvez payer son coût d'escouade autant de fois que vous voulez. Quand il arrive, créez autant de copies-jetons de ce permanent.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": []
+    },
+    {
+      "en": "Start your engines!",
+      "fr": "Allumez les moteurs",
+      "type": "ability word",
+      "hard": false,
+      "defEn": "If you control this and have no speed, your speed becomes 1. It goes up once per turn when an opponent loses life, to a maximum of 4.",
+      "defFr": "Si vous contrôlez ce permanent et n'avez pas de vitesse, votre vitesse devient 1. Elle augmente une fois par tour quand un adversaire perd des points de vie, jusqu'à 4.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "allumez les moteurs",
+        "allumezlesmoteurs",
+        "start your engines",
+        "startyourengines",
+        "Allumez les moteurs !"
+      ]
+    },
+    {
+      "en": "Station",
+      "fr": "Station",
+      "type": "ability",
+      "hard": false,
+      "defEn": "Tap another creature you control: put charge counters on this permanent equal to its power. Only as a sorcery. At certain thresholds it becomes a creature.",
+      "defFr": "Engagez une autre créature que vous contrôlez : mettez sur ce permanent des marqueurs « charge » égaux à sa force. Rituel uniquement. À certains seuils, il devient une créature.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": []
+    },
+    {
+      "en": "Storied",
+      "fr": "Illustre",
+      "type": "ability",
+      "hard": false,
+      "defEn": "If you control three or more artifacts, Sagas and/or legendary permanents, you have an enduring story for the rest of the game.",
+      "defFr": "Si vous contrôlez trois artefacts, Sagas et/ou permanents légendaires ou plus, vous avez une histoire durable pour le reste de la partie.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": []
+    },
+    {
+      "en": "Storm",
+      "fr": "Déluge",
+      "type": "ability",
+      "hard": true,
+      "defEn": "When you cast this spell, copy it for each spell cast before it this turn.",
+      "defFr": "Quand vous lancez ce sort, copiez-le pour chaque sort lancé avant lui ce tour-ci.",
+      "exEn": "You cast 3 spells, then a Storm spell: it triggers and creates 3 copies.",
+      "exFr": "Vous lancez 3 sorts puis un sort avec déluge : il se déclenche et crée 3 copies.",
+      "aliases": [
+        "deluge",
+        "storm",
+        "déluge",
+        "tempete",
+        "copie"
+      ]
+    },
+    {
+      "en": "Strange new worlds",
+      "fr": "De nouveaux mondes étranges",
+      "type": "ability word",
+      "hard": false,
+      "defEn": "Cost reduction based on the number of differently named lands you control.",
+      "defFr": "Réduction de coût selon le nombre de terrains de noms différents que vous contrôlez.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "de nouveaux mondes etranges",
+        "denouveauxmondesetranges",
+        "strangenewworlds"
+      ]
+    },
+    {
+      "en": "Strive",
+      "fr": "Obstination",
+      "type": "ability word",
+      "hard": false,
+      "defEn": "This spell costs more for each target beyond the first.",
+      "defFr": "Ce sort coûte plus cher pour chaque cible au-delà de la première.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": []
+    },
+    {
+      "en": "Sunburst",
+      "fr": "Solarisation",
+      "type": "ability",
+      "hard": false,
+      "defEn": "Enters with a +1/+1 counter (or a charge counter) for each color of mana spent to cast it.",
+      "defFr": "Arrive avec un marqueur +1/+1 (ou « charge ») pour chaque couleur de mana dépensée pour la lancer.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": []
+    },
+    {
+      "en": "Support",
+      "fr": "Soutenir",
+      "type": "action",
+      "hard": false,
+      "defEn": "Put a +1/+1 counter on each of up to N target creatures.",
+      "defFr": "Mettez un marqueur +1/+1 sur chacune de N créatures ciblées au maximum.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": []
+    },
+    {
+      "en": "Surge",
+      "fr": "Déferlement",
+      "type": "ability",
+      "hard": false,
+      "defEn": "You may cast this spell for its surge cost if you or a teammate has cast another spell this turn.",
+      "defFr": "Vous pouvez lancer ce sort pour son coût de déferlement si vous ou un coéquipier avez déjà lancé un autre sort ce tour-ci.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "deferlement"
+      ]
+    },
+    {
+      "en": "Surveil",
+      "fr": "Surveiller",
+      "type": "action",
+      "hard": false,
+      "defEn": "Look at the top N cards of your library, then put any number into your graveyard and the rest on top in any order.",
+      "defFr": "Regardez les N cartes du dessus de votre bibliothèque, puis mettez-en autant que vous voulez dans votre cimetière et le reste au-dessus dans l'ordre de votre choix.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "surveil",
+        "surveillance"
+      ]
+    },
+    {
+      "en": "Survival",
+      "fr": "Survie",
+      "type": "ability word",
+      "hard": false,
+      "defEn": "Triggers at your second main phase if this creature is tapped.",
+      "defFr": "Se déclenche à votre seconde phase principale si cette créature est engagée.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": []
+    },
+    {
+      "en": "Suspect",
+      "fr": "Suspecter",
+      "type": "action",
+      "hard": false,
+      "defEn": "The creature becomes suspected: it has menace and can't block.",
+      "defFr": "La créature devient suspecte : elle a la menace et ne peut pas bloquer.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": []
+    },
+    {
+      "en": "Suspend",
+      "fr": "Suspension",
+      "type": "ability",
+      "hard": true,
+      "defEn": "Instead of casting it, you may pay its suspend cost and exile it with N time counters. Remove one each upkeep; when the last is removed, cast it for free.",
+      "defFr": "Plutôt que de la lancer, vous pouvez payer son coût de suspension et l'exiler avec N marqueurs « temps ». Retirez-en un à chaque entretien ; au dernier, lancez-la gratuitement.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": []
+    },
+    {
+      "en": "Swampcycling",
+      "fr": "Recyclage de marais",
+      "type": "ability",
+      "hard": false,
+      "defEn": "{Cost}, Discard this card: search your library for a Swamp card, reveal it, put it into your hand, then shuffle.",
+      "defFr": "{Coût}, défaussez cette carte : cherchez dans votre bibliothèque une carte de marais, révélez-la, mettez-la dans votre main, puis mélangez.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "recyclagedemarais"
+      ]
+    },
+    {
+      "en": "Swampwalk",
+      "fr": "Traversée des marais",
+      "type": "ability",
+      "hard": false,
+      "defEn": "This creature can't be blocked as long as the defending player controls a Swamp.",
+      "defFr": "Cette créature ne peut pas être bloquée tant que le joueur défenseur contrôle un marais.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "traversee des marais",
+        "traverseedesmarais"
+      ]
+    },
+    {
+      "en": "Sweep",
+      "fr": "Balayage",
+      "type": "ability word",
+      "hard": false,
+      "defEn": "Return any number of basic lands of one type to hand; the effect scales with how many.",
+      "defFr": "Renvoyez en main autant de terrains de base d'un type que vous voulez ; l'effet dépend de leur nombre.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": []
+    },
+    {
+      "en": "Tap",
+      "fr": "Engager",
+      "type": "action",
+      "hard": false,
+      "defEn": "Turn a permanent sideways to show it has been used.",
+      "defFr": "Tourner un permanent sur le côté pour montrer qu'il a été utilisé.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": []
+    },
+    {
+      "en": "Teamwork",
+      "fr": "Travail d'équipe",
+      "type": "ability",
+      "hard": false,
+      "defEn": "As an additional cost to cast this spell, you may tap creatures you control with total power N or more.",
+      "defFr": "Comme coût supplémentaire pour lancer ce sort, vous pouvez engager des créatures que vous contrôlez de force totale N ou plus.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "travail d equipe",
+        "travail d'equipe",
+        "travaildequipe"
+      ]
+    },
+    {
+      "en": "Tempting offer",
+      "fr": "Offre tentante",
+      "type": "ability word",
+      "hard": false,
+      "defEn": "You make an offer: each opponent may accept it, and if they do you get it too.",
+      "defFr": "Vous faites une offre : chaque adversaire peut l'accepter, et dans ce cas vous l'obtenez aussi.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "offretentante",
+        "temptingoffer"
+      ]
+    },
+    {
+      "en": "Threshold",
+      "fr": "Seuil",
+      "type": "ability word",
+      "hard": false,
+      "defEn": "Bonus as long as seven or more cards are in your graveyard.",
+      "defFr": "Bonus tant qu'au moins sept cartes sont dans votre cimetière.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": []
+    },
+    {
+      "en": "Tiered",
+      "fr": "Niveaux de difficulté",
+      "type": "ability",
+      "hard": false,
+      "defEn": "Choose one mode and pay that mode's additional cost.",
+      "defFr": "Choisissez un mode et payez son coût supplémentaire.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "niveaux de difficulte",
+        "niveauxdedifficulte"
+      ]
+    },
+    {
+      "en": "Time Travel",
+      "fr": "Voyager dans le temps",
+      "type": "action",
+      "hard": false,
+      "defEn": "For each permanent or suspended card you choose that has time counters, add or remove a time counter.",
+      "defFr": "Pour chaque permanent ou carte suspendue de votre choix ayant des marqueurs « temps », ajoutez ou retirez un marqueur « temps ».",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "timetravel",
+        "voyagerdansletemps"
+      ]
+    },
+    {
+      "en": "Toxic",
+      "fr": "Toxique",
+      "type": "ability",
+      "hard": false,
+      "defEn": "Players dealt combat damage by this creature also get a number of poison counters equal to its toxic value.",
+      "defFr": "Les joueurs qui subissent des blessures de combat de cette créature reçoivent aussi un nombre de marqueurs poison égal à sa valeur de toxique.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "toxic",
+        "poison"
+      ]
+    },
+    {
+      "en": "Training",
+      "fr": "Entraînement",
+      "type": "ability",
+      "hard": false,
+      "defEn": "Whenever this creature attacks with another creature with greater power, put a +1/+1 counter on this creature.",
+      "defFr": "Chaque fois que cette créature attaque avec une autre créature de force supérieure, mettez un marqueur +1/+1 sur elle.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "entrainement"
+      ]
+    },
+    {
+      "en": "Trample",
+      "fr": "Piétinement",
+      "type": "ability",
+      "hard": true,
+      "defEn": "If this creature would assign enough damage to all creatures blocking it, the rest of its damage can be assigned to the player or planeswalker it's attacking.",
+      "defFr": "Si cette créature a assez de puissance pour assigner des blessures létales à toutes les créatures qui la bloquent, elle peut assigner le reste au joueur ou au planeswalker qu'elle attaque.",
+      "exEn": "A 5/5 with trample is blocked by a 2/2: it assigns 2 damage to the blocker and 3 to the defending player.",
+      "exFr": "Un 5/5 avec piétinement est bloqué par un 2/2 : il assigne 2 blessures au bloqueur et 3 au joueur défenseur.",
+      "aliases": [
+        "pietinement",
+        "pietiner",
+        "piétiner",
+        "ecraser",
+        "écraser"
+      ]
+    },
+    {
+      "en": "Transfigure",
+      "fr": "Transfiguration",
+      "type": "ability",
+      "hard": false,
+      "defEn": "{1}{B}{B}, Sacrifice this creature: search your library for a creature with the same mana value and put it onto the battlefield. Only as a sorcery.",
+      "defFr": "{1}{N}{N}, sacrifiez cette créature : cherchez une créature de même coût converti et mettez-la sur le champ de bataille. Rituel uniquement.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": []
+    },
+    {
+      "en": "Transform",
+      "fr": "Se transformer",
+      "type": "action",
+      "hard": false,
+      "defEn": "Turn a double-faced permanent over to its other face.",
+      "defFr": "Retourner un permanent à double face sur son autre face.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "setransformer"
+      ]
+    },
+    {
+      "en": "Transmute",
+      "fr": "Transmutation",
+      "type": "ability",
+      "hard": false,
+      "defEn": "{Cost}, Discard this card: search your library for a card with the same mana value, put it into your hand, then shuffle. Only as a sorcery.",
+      "defFr": "{Coût}, défaussez cette carte : cherchez dans votre bibliothèque une carte de même coût converti, mettez-la dans votre main, puis mélangez. Rituel uniquement.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": []
+    },
+    {
+      "en": "Treasure",
+      "fr": "Trésor",
+      "type": "action",
+      "hard": false,
+      "defEn": "Treasure token: an artifact with \"{T}, Sacrifice this token: Add one mana of any color.\"",
+      "defFr": "Jeton Trésor : un artefact avec « {T}, sacrifiez ce jeton : ajoutez un mana de la couleur de votre choix. »",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "tresor"
+      ]
+    },
+    {
+      "en": "Tribute",
+      "fr": "Tribut",
+      "type": "ability",
+      "hard": false,
+      "defEn": "As this creature enters, an opponent may put N +1/+1 counters on it. If they don't, you get a bonus effect.",
+      "defFr": "En arrivant, cette créature peut recevoir N marqueurs +1/+1 d'un adversaire. Sinon, vous obtenez un effet bonus.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": []
+    },
+    {
+      "en": "Triple",
+      "fr": "Tripler",
+      "type": "action",
+      "hard": false,
+      "defEn": "Triple a creature's power or toughness (or another value).",
+      "defFr": "Tripler la force ou l'endurance d'une créature (ou une autre valeur).",
+      "exEn": "",
+      "exFr": "",
+      "aliases": []
+    },
+    {
+      "en": "Typecycling",
+      "fr": "Recyclage de type",
+      "type": "ability",
+      "hard": false,
+      "defEn": "{Cost}, Discard this card: search your library for a card of the stated type, reveal it, put it into your hand, then shuffle.",
+      "defFr": "{Coût}, défaussez cette carte : cherchez dans votre bibliothèque une carte du type indiqué, révélez-la, mettez-la dans votre main, puis mélangez.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "recyclagedetype"
+      ]
+    },
+    {
+      "en": "Umbra armor",
+      "fr": "Armure d'umbra",
+      "type": "ability",
+      "hard": false,
+      "defEn": "Enchanted creature has: if it would be destroyed, instead remove all damage from it and destroy this Aura.",
+      "defFr": "La créature enchantée a : si elle devait être détruite, retirez-lui toutes ses blessures et détruisez cette Aura à la place.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "armure d ombre",
+        "armuredombre",
+        "umbraarmor",
+        "Armure d'ombre"
+      ]
+    },
+    {
+      "en": "Undaunted",
+      "fr": "Témérité",
+      "type": "ability",
+      "hard": false,
+      "defEn": "This spell costs {1} less to cast for each opponent.",
+      "defFr": "Ce sort coûte {1} de moins à lancer pour chaque adversaire.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "temerite"
+      ]
+    },
+    {
+      "en": "Underdog",
+      "fr": "Underdog",
+      "type": "ability word",
+      "hard": false,
+      "defEn": "",
+      "defFr": "",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [],
+      "frOk": false
+    },
+    {
+      "en": "Undergrowth",
+      "fr": "Maquis",
+      "type": "ability word",
+      "hard": false,
+      "defEn": "The effect counts the creature cards in your graveyard.",
+      "defFr": "L'effet compte les cartes de créature dans votre cimetière.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": []
+    },
+    {
+      "en": "Undying",
+      "fr": "Survivance",
+      "type": "ability",
+      "hard": true,
+      "defEn": "When this creature dies, if it had no +1/+1 counters on it, return it to the battlefield under its owner's control with a +1/+1 counter on it.",
+      "defFr": "Quand cette créature meurt, si elle n'avait aucun marqueur +1/+1, ramenez-la sur le champ de bataille sous le contrôle de son propriétaire avec un marqueur +1/+1.",
+      "exEn": "A 2/2 with undying dies: it returns as a 3/3. If it dies again (it has a counter), it stays dead.",
+      "exFr": "Un 2/2 avec survivance meurt : il revient en 3/3. S'il meurt à nouveau (il a un marqueur), il reste mort.",
+      "aliases": [
+        "undying",
+        "éternel",
+        "immortel",
+        "survivance"
+      ]
+    },
+    {
+      "en": "Unearth",
+      "fr": "Exhumation",
+      "type": "ability",
+      "hard": false,
+      "defEn": "{Cost}: Return this card from your graveyard to the battlefield. It gains haste. Exile it at the next end step or if it would leave the battlefield. Unearth only as a sorcery.",
+      "defFr": "{Coût} : ramenez cette carte de votre cimetière sur le champ de bataille. Elle gagne la célérité. Exilez-la à la prochaine étape de fin de tour ou si elle devait quitter le champ de bataille. Ne s'active qu'à vitesse de rituel.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "unearth",
+        "déterrer",
+        "deterrer"
+      ]
+    },
+    {
+      "en": "Unleash",
+      "fr": "Emportement",
+      "type": "ability",
+      "hard": false,
+      "defEn": "You may have this creature enter with a +1/+1 counter. It can't block as long as it has a +1/+1 counter on it.",
+      "defFr": "Vous pouvez faire arriver cette créature avec un marqueur +1/+1. Elle ne peut pas bloquer tant qu'elle a un marqueur +1/+1.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": []
+    },
+    {
+      "en": "Untap",
+      "fr": "Dégager",
+      "type": "action",
+      "hard": false,
+      "defEn": "Turn a tapped permanent upright again.",
+      "defFr": "Remettre droit un permanent engagé.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "degager"
+      ]
+    },
+    {
+      "en": "Valiant",
+      "fr": "Vaillant",
+      "type": "ability word",
+      "hard": false,
+      "defEn": "Triggers the first time each turn this creature becomes the target of a spell or ability you control.",
+      "defFr": "Se déclenche la première fois de chaque tour que cette créature devient la cible d'un sort ou d'une capacité que vous contrôlez.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": []
+    },
+    {
+      "en": "Vanishing",
+      "fr": "Disparition",
+      "type": "ability",
+      "hard": false,
+      "defEn": "Enters with N time counters. At your upkeep, remove one; when the last is removed, sacrifice it.",
+      "defFr": "Arrive avec N marqueurs « temps ». À votre entretien, retirez-en un ; quand le dernier est retiré, sacrifiez ce permanent.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": []
+    },
+    {
+      "en": "Venture into the dungeon",
+      "fr": "S'aventurer dans le donjon",
+      "type": "action",
+      "hard": false,
+      "defEn": "Move your marker down to the next room of a dungeon and get that room's effect.",
+      "defFr": "Avancez votre marqueur à la salle suivante d'un donjon et obtenez l'effet de cette salle.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "s aventurer dans le donjon",
+        "saventurerdansledonjon",
+        "ventureintothedungeon"
+      ]
+    },
+    {
+      "en": "Vigilance",
+      "fr": "Vigilance",
+      "type": "ability",
+      "hard": false,
+      "defEn": "Attacking doesn't cause this creature to tap.",
+      "defFr": "Attaquer n'engage pas cette créature.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "vigilant"
+      ]
+    },
+    {
+      "en": "Visit",
+      "fr": "Visite",
+      "type": "ability",
+      "hard": false,
+      "defEn": "Attraction keyword: when you roll to visit your Attractions and the result is lit on this Attraction, its effect happens.",
+      "defFr": "Mot-clé des Attractions : quand vous lancez le dé pour visiter vos attractions et que le résultat est allumé sur celle-ci, son effet se produit.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": []
+    },
+    {
+      "en": "Vivid",
+      "fr": "Éclatant",
+      "type": "ability word",
+      "hard": false,
+      "defEn": "The effect counts the colors among permanents you control.",
+      "defFr": "L'effet compte les couleurs parmi les permanents que vous contrôlez.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "eclatant"
+      ]
+    },
+    {
+      "en": "Void",
+      "fr": "Vide",
+      "type": "ability word",
+      "hard": false,
+      "defEn": "Bonus if a nonland permanent left the battlefield this turn or a spell was warped this turn.",
+      "defFr": "Bonus si un permanent non-terrain a quitté le champ de bataille ou si un sort a été warpé ce tour-ci.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": []
+    },
+    {
+      "en": "Vote",
+      "fr": "Voter",
+      "type": "action",
+      "hard": false,
+      "defEn": "Each player chooses one of the options. The effect depends on the vote totals.",
+      "defFr": "Chaque joueur choisit l'une des options. L'effet dépend du résultat du vote.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": []
+    },
+    {
+      "en": "Ward",
+      "fr": "Parade",
+      "type": "ability",
+      "hard": true,
+      "defEn": "Whenever this permanent becomes the target of a spell or ability an opponent controls, counter it unless that player pays the ward cost.",
+      "defFr": "Chaque fois que ce permanent devient la cible d'un sort ou d'une capacité contrôlé par un adversaire, ce sort ou cette capacité est contrecarré à moins que son contrôleur ne paie le coût de parade.",
+      "exEn": "Ward {2}: if your opponent targets it with a removal spell, they must pay {2} more or the spell is countered.",
+      "exFr": "Parade {2} : si votre adversaire le cible avec un sort de destruction, il doit payer {2} de plus, sinon le sort est contrecarré.",
+      "aliases": [
+        "ward",
+        "parade",
+        "gardien",
+        "taxe"
+      ]
+    },
+    {
+      "en": "Warp",
+      "fr": "Warp",
+      "type": "ability",
+      "hard": false,
+      "defEn": "You may cast this card from your hand for its warp cost. Exile it at the next end step, then you may cast it later from exile.",
+      "defFr": "Vous pouvez lancer cette carte depuis votre main pour son coût de warp. Exilez-la à la prochaine étape de fin de tour ; vous pourrez la lancer plus tard depuis l'exil.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "Hyperespace"
+      ]
+    },
+    {
+      "en": "Waterbend",
+      "fr": "Maîtriser l'Eau",
+      "type": "action",
+      "hard": false,
+      "defEn": "Pay a cost; you may tap untapped artifacts or creatures you control to pay generic mana in it.",
+      "defFr": "Payez un coût ; vous pouvez engager des artefacts ou créatures dégagés que vous contrôlez pour payer le mana générique.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "maitriser l eau",
+        "maitriser l'eau",
+        "maitriserleau"
+      ]
+    },
+    {
+      "en": "Web-slinging",
+      "fr": "Lanceur de toile",
+      "type": "ability",
+      "hard": false,
+      "defEn": "You may cast this spell by paying its cost and returning a tapped creature you control to its owner's hand.",
+      "defFr": "Vous pouvez lancer ce sort en payant son coût et en renvoyant dans sa main une créature engagée que vous contrôlez.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "lanceurdetoile",
+        "web slinging",
+        "webslinging"
+      ]
+    },
+    {
+      "en": "Will of the council",
+      "fr": "Volonté du conseil",
+      "type": "ability word",
+      "hard": false,
+      "defEn": "Each player votes; the outcome decides the effect.",
+      "defFr": "Chaque joueur vote ; le résultat détermine l'effet.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "volonte du conseil",
+        "volonteduconseil",
+        "willofthecouncil"
+      ]
+    },
+    {
+      "en": "Will of the Planeswalkers",
+      "fr": "Volonté des planeswalkers",
+      "type": "ability word",
+      "hard": false,
+      "defEn": "",
+      "defFr": "",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "volonte des planeswalkers",
+        "volontedesplaneswalkers",
+        "willoftheplaneswalkers"
+      ]
+    },
+    {
+      "en": "Wither",
+      "fr": "Flétrissure",
+      "type": "ability",
+      "hard": false,
+      "defEn": "This deals damage to creatures in the form of -1/-1 counters.",
+      "defFr": "Cette source inflige ses blessures aux créatures sous forme de marqueurs -1/-1.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "fletrissure",
+        "wither",
+        "flétrir",
+        "fletrir"
+      ]
+    },
+    {
+      "en": "Wizardcycling",
+      "fr": "Recyclage de mage",
+      "type": "ability",
+      "hard": false,
+      "defEn": "{Cost}, Discard this card: search your library for a Wizard card, reveal it, put it into your hand, then shuffle.",
+      "defFr": "{Coût}, défaussez cette carte : cherchez dans votre bibliothèque une carte de Sorcier, révélez-la, mettez-la dans votre main, puis mélangez.",
+      "exEn": "",
+      "exFr": "",
+      "aliases": [
+        "recyclagedemage"
+      ]
+    },
+    {
+      "en": "∞",
+      "fr": "∞ (Infini)",
+      "type": "ability",
+      "hard": false,
+      "defEn": "Infinity cards: the ability that follows applies as long as the permanent is harnessed.",
+      "defFr": "Cartes Infinity : la capacité qui suit s'applique tant que le permanent est exploité (harnessed).",
+      "exEn": "",
+      "exFr": "",
+      "aliases": []
+    }
+  ],
+  "interactions": [
+    {
+      "a": "deathtouch",
+      "b": "trample",
+      "fr": "Piétinement + contact mortel : 1 seul point de blessure est « létal » pour chaque bloqueur. L'attaquant assigne 1 blessure à chaque bloqueur et tout le reste au joueur ou au planeswalker attaqué. Exemple : un 5/5 avec les deux, bloqué par un 4/4, assigne 1 au bloqueur (qui meurt) et 4 au joueur.",
+      "en": "Trample + deathtouch: 1 damage is lethal to each blocker. The attacker assigns 1 to each blocker and everything else to the player or planeswalker. Example: a 5/5 with both, blocked by a 4/4, assigns 1 to the blocker (it dies) and 4 to the player."
+    },
+    {
+      "a": "deathtouch",
+      "b": "first strike",
+      "fr": "L'attaquant (ou le bloqueur) avec initiative et contact mortel détruit la créature en face avant qu'elle n'inflige des blessures, sauf si elle a aussi l'initiative.",
+      "en": "A creature with first strike and deathtouch destroys the creature in front of it before it deals damage, unless that creature also has first strike."
+    },
+    {
+      "a": "deathtouch",
+      "b": "double strike",
+      "fr": "Les premières blessures (initiative) avec contact mortel détruisent déjà le bloqueur : il ne frappe jamais en retour. Si l'attaquant a aussi piétinement, 1 blessure suffit par bloqueur à chaque frappe.",
+      "en": "The first-strike damage with deathtouch already destroys the blocker, so it never hits back. With trample as well, 1 damage per blocker is enough on each strike."
+    },
+    {
+      "a": "deathtouch",
+      "b": "indestructible",
+      "fr": "Le contact mortel ne tue pas une créature indestructible : il fonctionne en la « détruisant », ce que l'indestructible ignore.",
+      "en": "Deathtouch doesn't kill an indestructible creature: it works by destroying, which indestructible ignores."
+    },
+    {
+      "a": "deathtouch",
+      "b": "protection",
+      "fr": "Si la protection empêche les blessures de la source (même qualité, par exemple la couleur), aucune blessure n'est infligée, donc pas d'effet de contact mortel.",
+      "en": "If protection prevents the source's damage (same quality, e.g. color), no damage is dealt, so deathtouch has no effect."
+    },
+    {
+      "a": "deathtouch",
+      "b": "infect",
+      "fr": "Le contact mortel s'applique aussi aux blessures infligées sous forme de marqueurs (infection, flétrissure) : la créature blessée est détruite.",
+      "en": "Deathtouch also applies to damage dealt as counters (infect, wither): the damaged creature is destroyed."
+    },
+    {
+      "a": "trample",
+      "b": "protection",
+      "fr": "Si un piétineur est bloqué par une créature avec protection contre sa couleur, il doit quand même assigner des blessures létales (selon l'endurance) au bloqueur. Elles sont empêchées, mais le surplus passe au joueur.",
+      "en": "If a trampler is blocked by a creature with protection from its color, it still must assign lethal damage (based on toughness) to the blocker. That damage is prevented, but the excess goes to the player."
+    },
+    {
+      "a": "double strike",
+      "b": "trample",
+      "fr": "Le piétinement s'applique à chaque frappe. Si le bloqueur est mort après la première frappe, toute la seconde frappe va au joueur.",
+      "en": "Trample applies on each strike. If the blocker died after the first strike, the entire second strike goes to the player."
+    },
+    {
+      "a": "double strike",
+      "b": "lifelink",
+      "fr": "Vous gagnez de la vie à chaque frappe : deux fois la puissance de la créature.",
+      "en": "You gain life on each strike: twice the creature's power."
+    },
+    {
+      "a": "double strike",
+      "b": "infect",
+      "fr": "Deux fois plus de marqueurs poison (ou -1/-1) : un 3/3 avec double initiative et infection donne 6 marqueurs poison s'il n'est pas bloqué.",
+      "en": "Twice as many poison (or -1/-1) counters: an unblocked 3/3 with double strike and infect gives 6 poison counters."
+    },
+    {
+      "a": "lifelink",
+      "b": "infect",
+      "fr": "Lien de vie fonctionne avec les blessures d'infection : vous gagnez autant de points de vie que de blessures infligées, même si elles prennent la forme de marqueurs.",
+      "en": "Lifelink works with infect damage: you gain life equal to the damage dealt, even though it's dealt as counters."
+    },
+    {
+      "a": "flying",
+      "b": "reach",
+      "fr": "Une créature avec portée peut bloquer une créature avec vol.",
+      "en": "A creature with reach can block a creature with flying."
+    },
+    {
+      "a": "flying",
+      "b": "menace",
+      "fr": "Il faut deux bloqueurs, et chacun doit avoir le vol ou la portée : très difficile à bloquer.",
+      "en": "It takes two blockers, and each must have flying or reach: very hard to block."
+    },
+    {
+      "a": "infect",
+      "b": "proliferate",
+      "fr": "La prolifération ajoute un marqueur poison à chaque joueur qui en a déjà : combo classique de deck poison.",
+      "en": "Proliferate adds a poison counter to each player who already has some: a classic poison deck combo."
+    },
+    {
+      "a": "toxic",
+      "b": "proliferate",
+      "fr": "La prolifération ajoute un marqueur poison à chaque joueur qui en a déjà, ce qui accélère la victoire par poison.",
+      "en": "Proliferate adds a poison counter to each player who already has some, speeding up a poison win."
+    },
+    {
+      "a": "vigilance",
+      "b": "convoke",
+      "fr": "Une créature avec vigilance attaque sans s'engager, puis peut être engagée en seconde phase principale pour convoquer un sort.",
+      "en": "A creature with vigilance attacks without tapping, then can be tapped in the second main phase to convoke a spell."
+    }
+  ]
+}
