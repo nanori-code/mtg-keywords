@@ -1,7 +1,0 @@
-{
-  "keywords": [
-    {"en": "Earthbend", "fr": "Maîtrisez la Terre", "type": "action", "hard": false,
-     "defEn": "Target land you control becomes a 0/0 creature with haste that’s still a land. Put X +1/+1 counters on it. When it dies or is exiled, return it to the battlefield tapped.", "defFr": "Un terrain ciblé que vous contrôlez devient une créature 0/0 avec la célérité qui est toujours un terrain. Mettez X marqueurs +1/+1 sur lui. Quand il meurt ou qu'il est exilé, renvoyez-le sur le champ de bataille engagé.", "exEn": "You can attack without the risk of losing your land. You can use a land's sacrifice ability, as it will return. It is also a good way to trigger a landfall ability.", "exFr": "Vous pouvez attaquer sans risque de perdre votre terrain car il reviendra. Vous pouvez aussi utiliser la capacité de sacrifice d'un terrain pour la même raison. Enfin, c'est un bon moyen de déclencer une capacité de toucheterre.", "aliases": ["avatar","terrain"]}
-  ],
-  "interactions": []
-}
